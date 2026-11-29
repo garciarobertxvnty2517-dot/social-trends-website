@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-28T08:55:10.713956+00:00",
-  "generatedAtBeijing": "2026-11-28 16:55",
+  "generatedAt": "2026-11-29T08:47:57.211270+00:00",
+  "generatedAtBeijing": "2026-11-29 16:47",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
       "title": "实时讨论：Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "titleZh": "实时讨论：Meta whistleblower calls on Burnham to go further with ban on NDAs",
+      "titleZh": "实时讨论：Meta 内部举报人呼吁伯纳姆进一步推进对保密协议的禁令",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 86,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
-      "summaryZh": "中文翻译：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
+      "summaryZh": "中文翻译：Sarah Wynn-Williams表示，在一种令人联想到乔治·奥威尔《1984》的制度下，对人工智能心存疑虑的科技圈内人士正被噤声。这位Meta的举报人曾对社交媒体提出指控……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -40,12 +40,12 @@
     {
       "platform": "x",
       "title": "实时讨论：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-      "titleZh": "实时讨论：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+      "titleZh": "实时讨论：“如果机器人出错，谁来承担责任？” 零售商在黑色星期五启用人工智能购物助手，迈入未知领域",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 70,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
-      "summaryZh": "中文翻译：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
+      "summaryZh": "中文翻译：品牌方知道像Meta Muse这样的代理工具的使用正在增加，但不太可能将商店的钥匙交给它们。您是否已经下载了Meta的AI助手Muse，或者您是否打算下载？它们承诺……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -74,12 +74,12 @@
     {
       "platform": "x",
       "title": "实时讨论：Football Daily | Manchester City get that empty feeling as they fail to win again",
-      "titleZh": "实时讨论：Football Daily | Manchester City get that empty feeling as they fail to win again",
+      "titleZh": "实时讨论：足球日报 | 曼城再次未能取胜，感受到了空虚",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 86,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Early in the second half of Tuesday night’s National League South match between Torquay United and Chesham, play was briefly suspended due...",
-      "summaryZh": "中文翻译：Sign up now! Sign up now! Sign up now? Sign up now! Early in the second half of Tuesday night’s National League South match between Torquay United and Chesham, play was briefly suspended due...",
+      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！周二晚间，在托基联队与切舍姆队之间进行的英格兰足球南方联赛比赛下半场开始不久，比赛因……而短暂暂停。",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -107,81 +107,81 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：Elon Musk pledges to give two SpaceX shares to every child in the US",
-      "titleZh": "实时讨论：Elon Musk pledges to give two SpaceX shares to every child in the US",
+      "title": "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+      "titleZh": "实时讨论：“蓝潮”之后，风向好的硅谷转向远离右翼：“我不是‘让美国再次伟大’（Maga）的支持者”",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
+      "heat": 76,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：The total value of the shares could reach almost $18bn and comes as tech companies debate how to share the spoils of the AI boom Elon Musk, the world’s richest person, has pledged to give ev...",
-      "summaryZh": "中文翻译：The total value of the shares could reach almost $18bn and comes as tech companies debate how to share the spoils of the AI boom Elon Musk, the world’s richest person, has pledged to give ev...",
+      "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
+      "summaryZh": "中文翻译：从埃隆·马斯克到Palantir的亚历克斯·卡普，首席执行官们正在软化强硬立场，以期迎来民主党人的涌入。短短两年前，埃隆·马斯克站在数万名……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
           "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us"
+          "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms"
         }
       ],
       "accounts": [
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
         {
           "name": "@lifeof_scoop",
           "followers": "<10万需复核",
           "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         }
       ]
     },
     {
       "platform": "x",
-      "title": "实时讨论：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-      "titleZh": "实时讨论：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
+      "title": "实时讨论：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch",
+      "titleZh": "实时讨论：足球日报 | 拜仁慕尼黑在场上场下都自摆乌龙，情况越来越糟",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 71,
+      "heat": 82,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
-      "summaryZh": "中文翻译：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
+      "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Bayern Munich’s 2-1 defeat to Lille was arguably the most eye-catching of Wednesday night’s Bigger Cup results, but anyone who tuned into ...",
+      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！拜仁慕尼黑以2-1不敌里尔，这可能是周三晚大杯赛结果中最引人注目的，但任何观看比赛的人都会……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich"
         }
       ],
       "accounts": [
         {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@lifeof_scoop",
+          "name": "@TacticsJournal",
           "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-      "titleZh": "视觉热点：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+      "titleZh": "视觉热点：“如果机器人出错，谁来承担责任？” 零售商在黑色星期五启用人工智能购物助手，迈入未知领域",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 83,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
-      "summaryZh": "中文翻译：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
+      "summaryZh": "中文翻译：品牌方知道像Meta Muse这样的代理工具的使用正在增加，但不太可能将商店的钥匙交给它们。您是否已经下载了Meta的AI助手Muse，或者您是否打算下载？它们承诺……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -209,81 +209,47 @@
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-      "titleZh": "视觉热点：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
+      "title": "视觉热点：George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+      "titleZh": "视觉热点：乔治·拉塞尔从基米·安东内利手中夺得F1卡塔尔大奖赛杆位，兰多·诺里斯位列第三",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 78,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
-      "summaryZh": "中文翻译：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "titleZh": "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 71,
+      "heat": 70,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho o...",
-      "summaryZh": "中文翻译：Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho o...",
+      "summary": "公开来源显示该议题正在发酵：Russell dominates to beat teammate into second Piastri fourth, Hadjar fifth, Verstappen sixth George Russell had insisted he wanted to to do his talking on track after a fractious war of wor...",
+      "summaryZh": "中文翻译：拉塞尔表现出色，力压队友夺冠，皮亚斯特里第二，哈贾尔第四，维斯塔潘第六，乔治·拉塞尔此前曾坚持表示，他想在赛道上用表现说话，此前双方曾有过激烈的口水战……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery"
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1"
         }
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@TacticsJournal",
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
-          "name": "@elliottvenis",
+          "name": "@ImKushanK",
           "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
-      "titleZh": "视觉热点：Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
+      "titleZh": "视觉热点：黄仁勋向英伟达员工道歉，称自己正在接受心理治疗",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 81,
+      "heat": 83,
       "sentiment": "high",
       "summary": "公开来源显示该议题正在发酵：A day after returning to his company, Mr. Huang acknowledged that he had violated Nvidia’s code of conduct and “made some terrible mistakes.”",
-      "summaryZh": "中文翻译：A day after returning to his company, Mr. Huang acknowledged that he had violated Nvidia’s code of conduct and “made some terrible mistakes.”",
+      "summaryZh": "中文翻译：回到公司一天后，黄先生承认自己违反了英伟达的行为准则，并“犯了一些严重的错误”。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -293,31 +259,65 @@
       ],
       "accounts": [
         {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "业务运营和 AI 营销观点"
+        },
+        {
           "name": "@nathanallebach",
           "followers": "约5万",
           "why": "社媒观点和品牌人格化"
         },
         {
-          "name": "@SocialJesi",
+          "name": "@Bennettxai",
           "followers": "<10万需复核",
-          "why": "社媒技巧轻量解释"
+          "why": "AI 自动化实操拆解"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：How to Talk to Your Family About A.I. Doom at Thanksgiving",
+      "titleZh": "视觉热点：感恩节期间如何与家人谈论人工智能的末日",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 68,
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：For people steeped in the world of artificial intelligence, the topic could be a minefield at this year’s dinner.",
+      "summaryZh": "中文翻译：对于沉浸在人工智能世界中的人们来说，这个话题可能会成为今年晚宴上的一个雷区。",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/11/25/technology/thanksgiving-ai-doom-family.html"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
         },
         {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "业务运营和 AI 营销观点"
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         }
       ]
     },
     {
       "platform": "tiktok",
       "title": "短视频趋势：Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "titleZh": "短视频趋势：Meta whistleblower calls on Burnham to go further with ban on NDAs",
+      "titleZh": "短视频趋势：Meta 内部举报人呼吁伯纳姆进一步推进对保密协议的禁令",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
       "heat": 80,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
-      "summaryZh": "中文翻译：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
+      "summaryZh": "中文翻译：Sarah Wynn-Williams表示，在一种令人联想到乔治·奥威尔《1984》的制度下，对人工智能心存疑虑的科技圈内人士正被噤声。这位Meta的举报人曾对社交媒体提出指控……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -346,12 +346,12 @@
     {
       "platform": "tiktok",
       "title": "短视频趋势：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-      "titleZh": "短视频趋势：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+      "titleZh": "短视频趋势：“如果机器人出错，谁来承担责任？” 零售商在黑色星期五启用人工智能购物助手，迈入未知领域",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
       "heat": 73,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
-      "summaryZh": "中文翻译：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
+      "summaryZh": "中文翻译：品牌方知道像Meta Muse这样的代理工具的使用正在增加，但不太可能将商店的钥匙交给它们。您是否已经下载了Meta的AI助手Muse，或者您是否打算下载？它们承诺……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -380,12 +380,12 @@
     {
       "platform": "tiktok",
       "title": "短视频趋势：Football Daily | Manchester City get that empty feeling as they fail to win again",
-      "titleZh": "短视频趋势：Football Daily | Manchester City get that empty feeling as they fail to win again",
+      "titleZh": "短视频趋势：足球日报 | 曼城再次未能取胜，感受到了空虚",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
       "heat": 70,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Early in the second half of Tuesday night’s National League South match between Torquay United and Chesham, play was briefly suspended due...",
-      "summaryZh": "中文翻译：Sign up now! Sign up now! Sign up now? Sign up now! Early in the second half of Tuesday night’s National League South match between Torquay United and Chesham, play was briefly suspended due...",
+      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！周二晚间，在托基联队与切舍姆队之间进行的英格兰足球南方联赛比赛下半场开始不久，比赛因……而短暂暂停。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -413,81 +413,81 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Elon Musk pledges to give two SpaceX shares to every child in the US",
-      "titleZh": "短视频趋势：Elon Musk pledges to give two SpaceX shares to every child in the US",
+      "title": "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+      "titleZh": "短视频趋势：“蓝潮”之后，风向好的硅谷转向远离右翼：“我不是‘让美国再次伟大’（Maga）的支持者”",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 82,
+      "heat": 73,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：The total value of the shares could reach almost $18bn and comes as tech companies debate how to share the spoils of the AI boom Elon Musk, the world’s richest person, has pledged to give ev...",
-      "summaryZh": "中文翻译：The total value of the shares could reach almost $18bn and comes as tech companies debate how to share the spoils of the AI boom Elon Musk, the world’s richest person, has pledged to give ev...",
+      "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
+      "summaryZh": "中文翻译：从埃隆·马斯克到Palantir的亚历克斯·卡普，首席执行官们正在软化强硬立场，以期迎来民主党人的涌入。短短两年前，埃隆·马斯克站在数万名……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
           "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us"
+          "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms"
         }
       ],
       "accounts": [
         {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
         },
         {
           "name": "@Bennettxai",
           "followers": "<10万需复核",
           "why": "AI 自动化实操内容"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
         }
       ]
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-      "titleZh": "短视频趋势：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
+      "title": "短视频趋势：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch",
+      "titleZh": "短视频趋势：足球日报 | 拜仁慕尼黑在场上场下都自摆乌龙，情况越来越糟",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 70,
+      "heat": 75,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
-      "summaryZh": "中文翻译：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
+      "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Bayern Munich’s 2-1 defeat to Lille was arguably the most eye-catching of Wednesday night’s Bigger Cup results, but anyone who tuned into ...",
+      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！拜仁慕尼黑以2-1不敌里尔，这可能是周三晚大杯赛结果中最引人注目的，但任何观看比赛的人都会……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/26/football-daily-newsletter-bayern-munich"
         }
       ],
       "accounts": [
         {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         },
         {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@lifeof_scoop",
+          "name": "@igoeLFC",
           "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         }
       ]
     },
     {
       "platform": "facebook",
       "title": "社区话题：Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "titleZh": "社区话题：Meta whistleblower calls on Burnham to go further with ban on NDAs",
+      "titleZh": "社区话题：Meta 内部举报人呼吁伯纳姆进一步推进对保密协议的禁令",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 76,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
-      "summaryZh": "中文翻译：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
+      "summaryZh": "中文翻译：Sarah Wynn-Williams表示，在一种令人联想到乔治·奥威尔《1984》的制度下，对人工智能心存疑虑的科技圈内人士正被噤声。这位Meta的举报人曾对社交媒体提出指控……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -516,12 +516,12 @@
     {
       "platform": "facebook",
       "title": "社区话题：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-      "titleZh": "社区话题：‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
+      "titleZh": "社区话题：“如果机器人出错，谁来承担责任？” 零售商在黑色星期五启用人工智能购物助手，迈入未知领域",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 90,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
-      "summaryZh": "中文翻译：Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to ...",
+      "summaryZh": "中文翻译：品牌方知道像Meta Muse这样的代理工具的使用正在增加，但不太可能将商店的钥匙交给它们。您是否已经下载了Meta的AI助手Muse，或者您是否打算下载？它们承诺……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -549,47 +549,13 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-      "titleZh": "社区话题：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 74,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
-      "summaryZh": "中文翻译：Several employees say rapid speed at which algorithms work means mistakes can happen at greater scale Meta employees have expressed concern at the company’s push to replace human moderators ...",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
       "title": "社区话题：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch",
-      "titleZh": "社区话题：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch",
+      "titleZh": "社区话题：足球日报 | 拜仁慕尼黑在场上场下都自摆乌龙，情况越来越糟",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 68,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Bayern Munich’s 2-1 defeat to Lille was arguably the most eye-catching of Wednesday night’s Bigger Cup results, but anyone who tuned into ...",
-      "summaryZh": "中文翻译：Sign up now! Sign up now! Sign up now? Sign up now! Bayern Munich’s 2-1 defeat to Lille was arguably the most eye-catching of Wednesday night’s Bigger Cup results, but anyone who tuned into ...",
+      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！拜仁慕尼黑以2-1不敌里尔，这可能是周三晚大杯赛结果中最引人注目的，但任何观看比赛的人都会……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -599,9 +565,9 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         },
         {
           "name": "@goalflexo",
@@ -609,9 +575,43 @@
           "why": "足球短视频和球星热点二创"
         },
         {
-          "name": "@elliottvenis",
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’",
+      "titleZh": "社区话题：我们应该有多么惊慌失措？在发生大规模停电之后，专家告诉我们，我们离“世界末日”有多近。",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 71,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：As tech, travel and banking failures sweep the US, analysts and cyber-security directors discuss AI, underfunding and what keeps them up at night Grounded flights. Bank websites crashing. Mi...",
+      "summaryZh": "中文翻译：随着科技、旅游和银行业故障席卷美国，分析师和网络安全主管讨论了人工智能、资金不足以及让他们夜不能寐的问题。航班停飞。银行网站崩溃。Mi……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/nov/23/tech-outages-security-experts"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@ImKushanK",
           "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         }
       ]
     }
@@ -632,12 +632,12 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Elon Musk pledges to give two SpaceX shares to every child in the US": {
+    "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation": {
+    "实时讨论：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -647,17 +647,17 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher": {
+    "视觉热点：George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
     "视觉热点：Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    },
+    "视觉热点：How to Talk to Your Family About A.I. Doom at Thanksgiving": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -677,12 +677,12 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Elon Musk pledges to give two SpaceX shares to every child in the US": {
+    "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation": {
+    "短视频趋势：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -697,12 +697,12 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation": {
+    "社区话题：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：Football Daily | Bayern Munich go from bad to worse with own goals on and off the pitch": {
+    "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
