@@ -1,85 +1,51 @@
 {
-  "generatedAt": "2026-11-30T09:52:53.657530+00:00",
-  "generatedAtBeijing": "2026-11-30 17:52",
+  "generatedAt": "2026-12-01T17:24:06.492523+00:00",
+  "generatedAtBeijing": "2026-12-02 01:24",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
-      "title": "实时讨论：Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "titleZh": "实时讨论：Meta 内部举报人呼吁伯纳姆进一步推进对保密协议的禁令",
+      "title": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 86,
+      "heat": 84,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
-      "summaryZh": "中文翻译：Sarah Wynn-Williams表示，对人工智能心存忧虑的科技业内人士正被一个令人联想到乔治·奥威尔《1984》的体系所噤声。这位Meta的举报人曾对社交媒体提出指控……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
-      "titleZh": "实时讨论：麦克佩克的精彩进球帮助哈茨报了凯尔特人上周末惨败之仇",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 73,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concl...",
-      "summaryZh": "中文翻译：赫特队及其球迷为此等待了漫长的六个月。只有爱丁堡俱乐部以凯尔特人为代价赢得奖杯，才能驱散5月份的阴霾，届时2025-26赛季将……",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
+      "summaryZh": "中文翻译：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report"
+          "url": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast"
         }
       ],
       "accounts": [
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
         }
       ]
     },
     {
       "platform": "x",
       "title": "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-      "titleZh": "实时讨论：“蓝潮”之后，风向好的硅谷转向远离右翼：“我不是‘让美国再次伟大’（Maga）的拥趸”",
+      "titleZh": "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 78,
+      "heat": 80,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
-      "summaryZh": "中文翻译：从埃隆·马斯克到Palantir的亚历克斯·卡普，首席执行官们正软化强硬立场，以期迎来民主党的涌入。短短两年前，埃隆·马斯克站在数万名……",
+      "summaryZh": "中文翻译：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -89,82 +55,14 @@
       ],
       "accounts": [
         {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@Bennettxai",
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
+          "why": "本地 newsletter 和 AI 小生意拆解"
         },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge",
-      "titleZh": "实时讨论：在胜利时改变策略？国际足联足球排名中的最大跃升 | 知识",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 71,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Plus: clubs with roads on their team badges, most and fewest managers per league title, and more Mail us with all of your questions and answers “The Scotland men’s team’s highest Fifa rankin...",
-      "summaryZh": "中文翻译：此外：队徽上有道路的俱乐部、每座联赛冠军对应的最多和最少主教练人数等。请将您所有的问题和答案发送给我们“苏格兰男子足球队的最高FIFA排名……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/18/biggest-leaps-across-fifa-football-rankings-the-knowledge"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker",
-      "titleZh": "实时讨论：酋长队在性侵指控后让贾斯汀·塔克重返NFL，并让巴特克坐冷板凳",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 78,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Tucker was banned under NFL’s conduct policy Butker has missed eight of 23 FG attempts this season The Kansas City Chiefs have benched struggling kicker Harrison Butker and elevated Justin T...",
-      "summaryZh": "中文翻译：塔克因违反NFL行为政策而被禁赛。本赛季，巴特克在23次射门中错失了8次。堪萨斯城酋长队已将表现不佳的踢球手哈里森·巴特克下放到替补席，并提拔了贾斯汀·T……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/nov/29/chiefs-justin-tucker-harrison-butker-nfl"
-        }
-      ],
-      "accounts": [
         {
           "name": "@ImKushanK",
           "followers": "约5万",
           "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
           "name": "@marcinteodoru",
@@ -174,19 +72,189 @@
       ]
     },
     {
-      "platform": "instagram",
-      "title": "视觉热点：McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
-      "titleZh": "视觉热点：麦克佩克的精彩进球帮助哈茨报了凯尔特人上周末惨败之仇",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 91,
+      "platform": "x",
+      "title": "实时讨论：Jason Wilcox leaves Manchester United after heavy criticism from fans",
+      "titleZh": "实时讨论：Jason Wilcox leaves Manchester United after heavy criticism from fans",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 71,
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：Director of football goes after two and a half years Position was under scrutiny with the team in 19th Jason Wilcox has left his role as Manchester United’s director of football after two an...",
+      "summaryZh": "中文翻译：Director of football goes after two and a half years Position was under scrutiny with the team in 19th Jason Wilcox has left his role as Manchester United’s director of football after two an...",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：The 2035 Women’s World Cup has huge potential for women and girls in UK",
+      "titleZh": "实时讨论：The 2035 Women’s World Cup has huge potential for women and girls in UK",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 78,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concl...",
-      "summaryZh": "中文翻译：赫特队及其球迷为此等待了漫长的六个月。只有爱丁堡俱乐部以凯尔特人为代价赢得奖杯，才能驱散5月份的阴霾，届时2025-26赛季将……",
+      "summary": "公开来源显示该议题正在发酵：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
+      "summaryZh": "中文翻译：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/23/2035-womens-world-cup-potential-women-girls-uk"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Ousmane Dembélé quietly becomes the main man after long journey to the top",
+      "titleZh": "实时讨论：Ousmane Dembélé quietly becomes the main man after long journey to the top",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 73,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
+      "summaryZh": "中文翻译：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2025/dec/20/ousmane-dembele-quietly-becomes-the-main-man-after-long-journey-to-the-top"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：Ukraine v England: Women’s World Cup playoff first leg – live",
+      "titleZh": "视觉热点：Ukraine v England: Women’s World Cup playoff first leg – live",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 82,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Live updates from the tie in Spain; kick-off 5pm GMT Read today’s Moving the Goalposts | Email Niall here 4 mins: Walsh’s through ball almost connects with Russo but Ukraine clear away for a...",
+      "summaryZh": "中文翻译：Live updates from the tie in Spain; kick-off 5pm GMT Read today’s Moving the Goalposts | Email Niall here 4 mins: Walsh’s through ball almost connects with Russo but Ukraine clear away for a...",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report"
+          "url": "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
+      "titleZh": "视觉热点：30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 84,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more Black Friday and Cyber Monday deals aren’t reserved for pricey vacuum cleane...",
+      "summaryZh": "中文翻译：We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more Black Friday and Cyber Monday deals aren’t reserved for pricey vacuum cleane...",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
+      "titleZh": "视觉热点：Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 74,
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：Each manager allowed at least two challenges per tie Football Video Support system to be used from January A VAR-style system which allows managers to challenge referees’ decisions will be p...",
+      "summaryZh": "中文翻译：Each manager allowed at least two challenges per tie Football Video Support system to be used from January A VAR-style system which allows managers to challenge referees’ decisions will be p...",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs"
         }
       ],
       "accounts": [
@@ -210,12 +278,12 @@
     {
       "platform": "instagram",
       "title": "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "titleZh": "视觉热点：亚历杭德罗·加尔纳乔和阿斯顿维拉被弃租借球员的离奇遭遇 | 本·费舍尔",
+      "titleZh": "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 73,
+      "heat": 69,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho o...",
-      "summaryZh": "中文翻译：乌奈·埃梅里想要这名边锋，但尽管阿斯顿维拉的进攻陷入困境，他还是像上赛季的哈维·埃利奥特一样被晾在一边。本周是亚历杭德罗·加尔纳乔……三周年。",
+      "summaryZh": "中文翻译：Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho o...",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -225,214 +293,39 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
           "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "why": "足球短视频和球星热点二创"
         },
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Juszczyk says Emmanwori threatened ‘to spit on my wife’ before 49ers-Seahawks scuffle",
-      "titleZh": "视觉热点：Juszczyk称，在49人队与海鹰队的冲突发生前，Emmanwori曾威胁“要朝我妻子吐口水”",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 83,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Seattle safety calls opponent ‘ultra soft’ after comments San Francisco roared back to win the contest 20-17 The intensity of the rivalry between the Seattle Seahawks and San Francisco 49ers...",
-      "summaryZh": "中文翻译：西雅图队在对手发表言论后称其“过于软弱”，旧金山队随后奋起反击，以20-17赢得比赛。西雅图海鹰队与旧金山49人队之间的激烈对抗……",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/nov/29/kyle-juszczyk-nick-emmanwori-comments-49ers-seahawks-nfl"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@hannahmarieden",
-          "followers": "约2.4万",
-          "why": "亲子活动和家庭生活"
-        },
-        {
-          "name": "@baby.toddler.teacher",
-          "followers": "<10万需复核",
-          "why": "儿童发展和育儿教学"
-        },
-        {
-          "name": "@judge_vondab",
-          "followers": "约5万",
-          "why": "家庭议题和个人故事"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
-      "titleZh": "视觉热点：黄仁勋向英伟达员工道歉，并表示自己正在接受心理治疗",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 81,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：A day after returning to his company, Mr. Huang acknowledged that he had violated Nvidia’s code of conduct and “made some terrible mistakes.”",
-      "summaryZh": "中文翻译：回到公司一天后，黄先生承认自己违反了英伟达的行为准则，并“犯了一些严重的错误”。",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@nathanallebach",
-          "followers": "约5万",
-          "why": "社媒观点和品牌人格化"
-        },
-        {
-          "name": "@SocialJesi",
-          "followers": "<10万需复核",
-          "why": "社媒技巧轻量解释"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "业务运营和 AI 营销观点"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         }
       ]
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "titleZh": "短视频趋势：Meta 内部举报人呼吁伯纳姆进一步推进对保密协议的禁令",
+      "title": "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 80,
+      "heat": 76,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
-      "summaryZh": "中文翻译：Sarah Wynn-Williams表示，对人工智能心存忧虑的科技业内人士正被一个令人联想到乔治·奥威尔《1984》的体系所噤声。这位Meta的举报人曾对社交媒体提出指控……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
-      "titleZh": "短视频趋势：麦克佩克的精彩进球帮助哈茨报了凯尔特人上周末惨败之仇",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 86,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concl...",
-      "summaryZh": "中文翻译：赫特队及其球迷为此等待了漫长的六个月。只有爱丁堡俱乐部以凯尔特人为代价赢得奖杯，才能驱散5月份的阴霾，届时2025-26赛季将……",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
+      "summaryZh": "中文翻译：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report"
+          "url": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast"
         }
       ],
       "accounts": [
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-      "titleZh": "短视频趋势：“蓝潮”之后，风向好的硅谷转向远离右翼：“我不是‘让美国再次伟大’（Maga）的拥趸”",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 75,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
-      "summaryZh": "中文翻译：从埃隆·马斯克到Palantir的亚历克斯·卡普，首席执行官们正软化强硬立场，以期迎来民主党的涌入。短短两年前，埃隆·马斯克站在数万名……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge",
-      "titleZh": "短视频趋势：在胜利时改变策略？国际足联足球排名中的最大跃升 | 知识",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 72,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Plus: clubs with roads on their team badges, most and fewest managers per league title, and more Mail us with all of your questions and answers “The Scotland men’s team’s highest Fifa rankin...",
-      "summaryZh": "中文翻译：此外：队徽上有道路的俱乐部、每座联赛冠军对应的最多和最少主教练人数等。请将您所有的问题和答案发送给我们“苏格兰男子足球队的最高FIFA排名……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/18/biggest-leaps-across-fifa-football-rankings-the-knowledge"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
         {
           "name": "@igoeLFC",
           "followers": "<10万需复核",
@@ -442,23 +335,130 @@
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         }
       ]
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker",
-      "titleZh": "短视频趋势：酋长队在性侵指控后让贾斯汀·塔克重返NFL，并让巴特克坐冷板凳",
+      "title": "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
+      "titleZh": "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 81,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Tucker was banned under NFL’s conduct policy Butker has missed eight of 23 FG attempts this season The Kansas City Chiefs have benched struggling kicker Harrison Butker and elevated Justin T...",
-      "summaryZh": "中文翻译：塔克因违反NFL行为政策而被禁赛。本赛季，巴特克在23次射门中错失了8次。堪萨斯城酋长队已将表现不佳的踢球手哈里森·巴特克下放到替补席，并提拔了贾斯汀·T……",
+      "heat": 77,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
+      "summaryZh": "中文翻译：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/nov/29/chiefs-justin-tucker-harrison-butker-nfl"
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        },
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：The 2035 Women’s World Cup has huge potential for women and girls in UK",
+      "titleZh": "短视频趋势：The 2035 Women’s World Cup has huge potential for women and girls in UK",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 76,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
+      "summaryZh": "中文翻译：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/23/2035-womens-world-cup-potential-women-girls-uk"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Ousmane Dembélé quietly becomes the main man after long journey to the top",
+      "titleZh": "短视频趋势：Ousmane Dembélé quietly becomes the main man after long journey to the top",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 72,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
+      "summaryZh": "中文翻译：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2025/dec/20/ousmane-dembele-quietly-becomes-the-main-man-after-long-journey-to-the-top"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+      "titleZh": "短视频趋势：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 71,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
+      "summaryZh": "中文翻译：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
         }
       ],
       "accounts": [
@@ -468,65 +468,65 @@
           "why": "AI 营销和业务运营内容"
         },
         {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：Meta whistleblower calls on Burnham to go further with ban on NDAs",
-      "titleZh": "社区话题：Meta 内部举报人呼吁伯纳姆进一步推进对保密协议的禁令",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 76,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sarah Wynn-Williams says tech insiders with concerns about AI are being silenced in system reminiscent of George Orwell’s 1984 The Meta whistleblower who made allegations about the social me...",
-      "summaryZh": "中文翻译：Sarah Wynn-Williams表示，对人工智能心存忧虑的科技业内人士正被一个令人联想到乔治·奥威尔《1984》的体系所噤声。这位Meta的举报人曾对社交媒体提出指控……",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/meta-whistleblower-sarah-wynn-williams-calls-on-burnham-to-go-further-with-ban-on-non-disclosure-agreements"
-        }
-      ],
-      "accounts": [
-        {
           "name": "@lifeof_scoop",
           "followers": "<10万需复核",
           "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
         }
       ]
     },
     {
       "platform": "facebook",
-      "title": "社区话题：Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker",
-      "titleZh": "社区话题：酋长队在性侵指控后让贾斯汀·塔克重返NFL，并让巴特克坐冷板凳",
+      "title": "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 74,
+      "heat": 87,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Tucker was banned under NFL’s conduct policy Butker has missed eight of 23 FG attempts this season The Kansas City Chiefs have benched struggling kicker Harrison Butker and elevated Justin T...",
-      "summaryZh": "中文翻译：塔克因违反NFL行为政策而被禁赛。本赛季，巴特克在23次射门中错失了8次。堪萨斯城酋长队已将表现不佳的踢球手哈里森·巴特克下放到替补席，并提拔了贾斯汀·T……",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
+      "summaryZh": "中文翻译：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/nov/29/chiefs-justin-tucker-harrison-butker-nfl"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+      "titleZh": "社区话题：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 90,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
+      "summaryZh": "中文翻译：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
         }
       ],
       "accounts": [
@@ -536,9 +536,9 @@
           "why": "AI 视觉内容和教程表达"
         },
         {
-          "name": "@Bennettxai",
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
+          "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
           "name": "@ImKushanK",
@@ -550,12 +550,12 @@
     {
       "platform": "facebook",
       "title": "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’",
-      "titleZh": "社区话题：我们应该有多么惊慌失措？在经历大规模停电后，专家告诉我们，我们离“世界末日”有多近。",
+      "titleZh": "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 73,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：As tech, travel and banking failures sweep the US, analysts and cyber-security directors discuss AI, underfunding and what keeps them up at night Grounded flights. Bank websites crashing. Mi...",
-      "summaryZh": "中文翻译：随着技术、旅游和银行业故障席卷美国，分析师和网络安全主管讨论了人工智能、资金不足以及让他们夜不能寐的问题。航班停飞。银行网站崩溃。Mi……",
+      "summaryZh": "中文翻译：As tech, travel and banking failures sweep the US, analysts and cyber-security directors discuss AI, underfunding and what keeps them up at night Grounded flights. Bank websites crashing. Mi...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -583,46 +583,41 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-      "titleZh": "社区话题：“我告诉它永远不要再给我打电话了”：人工智能机器人给英国餐厅预订造成了混乱",
+      "title": "社区话题：A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+      "titleZh": "社区话题：A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 68,
+      "heat": 74,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and returning to usi...",
-      "summaryZh": "中文翻译：Meta声称其Muse助手将让用户的生活更加轻松，但企业主表示，人工智能正在迫使他们回归模拟时代。餐厅老板正在与一群人工智能机器人作斗争，并重新开始使用……",
+      "summary": "公开来源显示该议题正在发酵：Elon Musk and Sam Altman among those rejoicing but Google, Meta and Apple chiefs have declined to weigh in The phrase “return of the king” rippled across social media on Monday. A vocal subs...",
+      "summaryZh": "中文翻译：Elon Musk and Sam Altman among those rejoicing but Google, Meta and Apple chiefs have declined to weigh in The phrase “return of the king” rippled across social media on Monday. A vocal subs...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"
+          "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech"
         }
       ],
       "accounts": [
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        },
         {
           "name": "@lifeof_scoop",
           "followers": "<10万需复核",
           "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
         }
       ]
     }
   ],
   "audienceMap": {
-    "实时讨论：Meta whistleblower calls on Burnham to go further with ban on NDAs": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic": {
+    "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -632,17 +627,32 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge": {
+    "实时讨论：Jason Wilcox leaves Manchester United after heavy criticism from fans": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker": {
+    "实时讨论：The 2035 Women’s World Cup has huge potential for women and girls in UK": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "视觉热点：McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic": {
+    "实时讨论：Ousmane Dembélé quietly becomes the main man after long journey to the top": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "视觉热点：Ukraine v England: Women’s World Cup playoff first leg – live": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    },
+    "视觉热点：30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    },
+    "视觉热点：Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -652,22 +662,7 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Juszczyk says Emmanwori threatened ‘to spit on my wife’ before 49ers-Seahawks scuffle": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "视觉热点：Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "短视频趋势：Meta whistleblower calls on Burnham to go further with ban on NDAs": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
-    "短视频趋势：McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic": {
+    "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -677,22 +672,27 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge": {
+    "短视频趋势：The 2035 Women’s World Cup has huge potential for women and girls in UK": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker": {
+    "短视频趋势：Ousmane Dembélé quietly becomes the main man after long journey to the top": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "社区话题：Meta whistleblower calls on Burnham to go further with ban on NDAs": {
+    "短视频趋势：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
+    "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：Chiefs give NFL return to Justin Tucker after sexual assault allegations and bench Butker": {
+    "社区话题：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
@@ -702,7 +702,7 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings": {
+    "社区话题：A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
