@@ -1,17 +1,85 @@
 {
-  "generatedAt": "2026-12-01T17:24:06.492523+00:00",
-  "generatedAtBeijing": "2026-12-02 01:24",
+  "generatedAt": "2026-12-02T22:44:20.390786+00:00",
+  "generatedAtBeijing": "2026-12-03 06:44",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
-      "title": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "titleZh": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "title": "实时讨论：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
+      "titleZh": "实时讨论：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
+      "heat": 72,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
+      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "titleZh": "实时讨论：欧洲足球：巴塞罗那大胜拉科鲁尼亚，多特蒙德不敌勒沃库森",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 78,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
+      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森科莫完胜尤文图斯，那不勒斯被萨索洛逼平拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "实时讨论：南安普敦在“偷拍门”对决中获胜，剑桥联队痛宰彼得堡联队：足球周刊——播客",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 80,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
-      "summaryZh": "中文翻译：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
+      "summaryZh": "中文翻译：George Elek、Ali Maxwell和Will Unwin将与Max Rushden一起参与英格兰足球联赛（EFL）的《足球周刊》特别节目。在Apple Podcasts上评分、评论、分享，并通过电子邮件加入讨论。在播客中……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -21,11 +89,6 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
@@ -34,103 +97,6 @@
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-      "titleZh": "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 80,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
-      "summaryZh": "中文翻译：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Jason Wilcox leaves Manchester United after heavy criticism from fans",
-      "titleZh": "实时讨论：Jason Wilcox leaves Manchester United after heavy criticism from fans",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 71,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Director of football goes after two and a half years Position was under scrutiny with the team in 19th Jason Wilcox has left his role as Manchester United’s director of football after two an...",
-      "summaryZh": "中文翻译：Director of football goes after two and a half years Position was under scrutiny with the team in 19th Jason Wilcox has left his role as Manchester United’s director of football after two an...",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：The 2035 Women’s World Cup has huge potential for women and girls in UK",
-      "titleZh": "实时讨论：The 2035 Women’s World Cup has huge potential for women and girls in UK",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 78,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
-      "summaryZh": "中文翻译：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/23/2035-womens-world-cup-potential-women-girls-uk"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@marfawe",
@@ -141,60 +107,21 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：Ousmane Dembélé quietly becomes the main man after long journey to the top",
-      "titleZh": "实时讨论：Ousmane Dembélé quietly becomes the main man after long journey to the top",
+      "title": "实时讨论：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+      "titleZh": "实时讨论：表现低迷的美国女足国家队以 0-1 输给牙买加队：出了什么问题，这对世界杯意味着什么？",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 73,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
-      "summaryZh": "中文翻译：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
+      "summary": "公开来源显示该议题正在发酵：A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United ...",
+      "summaryZh": "中文翻译：牙买加队表现出色，雷鬼女郎队攻入队史首球并战胜美国队。有条不紊、沉着冷静的牙买加队攻入队史对阵美国队的首粒进球……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2025/dec/20/ousmane-dembele-quietly-becomes-the-main-man-after-long-journey-to-the-top"
+          "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup"
         }
       ],
       "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Ukraine v England: Women’s World Cup playoff first leg – live",
-      "titleZh": "视觉热点：Ukraine v England: Women’s World Cup playoff first leg – live",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 82,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Live updates from the tie in Spain; kick-off 5pm GMT Read today’s Moving the Goalposts | Email Niall here 4 mins: Walsh’s through ball almost connects with Russo but Ukraine clear away for a...",
-      "summaryZh": "中文翻译：Live updates from the tie in Spain; kick-off 5pm GMT Read today’s Moving the Goalposts | Email Niall here 4 mins: Walsh’s through ball almost connects with Russo but Ukraine clear away for a...",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
         {
           "name": "@elliottvenis",
           "followers": "约5万",
@@ -204,91 +131,28 @@
           "name": "@marfawe",
           "followers": "约2万",
           "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         }
       ]
     },
     {
-      "platform": "instagram",
-      "title": "视觉热点：30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
-      "titleZh": "视觉热点：30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 84,
+      "platform": "x",
+      "title": "实时讨论：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+      "titleZh": "实时讨论：“有毒”和“荒谬”：糟糕的表现正在加深曼联球迷的末日感",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 68,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more Black Friday and Cyber Monday deals aren’t reserved for pricey vacuum cleane...",
-      "summaryZh": "中文翻译：We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more Black Friday and Cyber Monday deals aren’t reserved for pricey vacuum cleane...",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
-      "titleZh": "视觉热点：Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 74,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Each manager allowed at least two challenges per tie Football Video Support system to be used from January A VAR-style system which allows managers to challenge referees’ decisions will be p...",
-      "summaryZh": "中文翻译：Each manager allowed at least two challenges per tie Football Video Support system to be used from January A VAR-style system which allows managers to challenge referees’ decisions will be p...",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "summary": "公开来源显示该议题正在发酵：Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 1...",
+      "summaryZh": "中文翻译：在老特拉福德的看台上，愤怒情绪正在蔓延，两场连续的4-0失利加剧了有关降级的讨论。在英超联赛的12场比赛中，曼联处于令人沮丧的第1……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "titleZh": "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 69,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho o...",
-      "summaryZh": "中文翻译：Unai Emery wanted the winger but, like Harvey Elliott last season, he has been left out in the cold despite Villa’s attacking struggles It is three years this week since Alejandro Garnacho o...",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/25/alejandro-garnacho-aston-villa-loanees-unai-emery"
+          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom"
         }
       ],
       "accounts": [
@@ -306,125 +170,227 @@
           "name": "@Alwys_ChsngFPL",
           "followers": "<10万，FPL 小号",
           "why": "Fantasy football 数据和差异化选题"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
+      "titleZh": "视觉热点：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 72,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
+      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "titleZh": "视觉热点：欧洲足球：巴塞罗那大胜拉科鲁尼亚，多特蒙德不敌勒沃库森",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 72,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
+      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森科莫完胜尤文图斯，那不勒斯被萨索洛逼平拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+      "titleZh": "视觉热点：英国大臣表示，英国人应开立两个银行账户，以防人工智能网络攻击",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 81,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselve...",
+      "summaryZh": "中文翻译：在政府警告英国人储备食物和水之后，Kanishka Narayan敦促公众在经济上保护自己，英国人应考虑开设两个银行账户来保护自己……",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        },
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：A.I. Is His Wingman",
+      "titleZh": "视觉热点：人工智能是他的僚机",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 74,
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
+      "summaryZh": "中文翻译：为了找到人生伴侣，一位曼哈顿男子使用聊天机器人和人工智能代理来完善自己的约会资料、规划约会并分析他秘密录制的谈话。有什么理由不爱呢？",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@ciarachanelself",
+          "followers": "约6.1万",
+          "why": "亲子/生活化短视频表达"
+        },
+        {
+          "name": "@carleygoodmenu",
+          "followers": "约3.2万",
+          "why": "妈妈日常和家庭消费内容"
+        },
+        {
+          "name": "@baby.toddler.teacher",
+          "followers": "<10万需复核",
+          "why": "儿童发展和育儿教学"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
+      "titleZh": "短视频趋势：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 79,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
+      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "titleZh": "短视频趋势：欧洲足球：巴塞罗那大胜拉科鲁尼亚，多特蒙德不敌勒沃库森",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 88,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
+      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森科莫完胜尤文图斯，那不勒斯被萨索洛逼平拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
     {
       "platform": "tiktok",
       "title": "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "titleZh": "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "短视频趋势：南安普敦在“偷拍门”对决中获胜，剑桥联队痛宰彼得堡联队：足球周刊——播客",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 76,
+      "heat": 72,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
-      "summaryZh": "中文翻译：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
+      "summaryZh": "中文翻译：George Elek、Ali Maxwell和Will Unwin将与Max Rushden一起参与英格兰足球联赛（EFL）的《足球周刊》特别节目。在Apple Podcasts上评分、评论、分享，并通过电子邮件加入讨论。在播客中……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
           "label": "Guardian Football",
           "url": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-      "titleZh": "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 77,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
-      "summaryZh": "中文翻译：From Elon Musk to Palantir’s Alex Karp, CEOs are softening hardline stances in expectation of an influx of Democrats A short two years ago, Elon Musk stood before an audience of tens of thou...",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/us-news/2026/nov/21/silicon-valley-pivot-us-midterms"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：The 2035 Women’s World Cup has huge potential for women and girls in UK",
-      "titleZh": "短视频趋势：The 2035 Women’s World Cup has huge potential for women and girls in UK",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 76,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
-      "summaryZh": "中文翻译：Maximising the societal impact of the tournament, especially combating misogyny, should be a top priority The announcement that the 2035 Women’s World Cup will be hosted in England, Scotland...",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/23/2035-womens-world-cup-potential-women-girls-uk"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Ousmane Dembélé quietly becomes the main man after long journey to the top",
-      "titleZh": "短视频趋势：Ousmane Dembélé quietly becomes the main man after long journey to the top",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 72,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
-      "summaryZh": "中文翻译：The Frenchman, who has been named the best male footballer in the world by the Guardian, has benefitted from PSG’s focus on the team rather than individuals What makes a good player great, a...",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2025/dec/20/ousmane-dembele-quietly-becomes-the-main-man-after-long-journey-to-the-top"
         }
       ],
       "accounts": [
@@ -447,52 +413,18 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-      "titleZh": "短视频趋势：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+      "title": "短视频趋势：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+      "titleZh": "短视频趋势：表现低迷的美国女足国家队以 0-1 输给牙买加队：出了什么问题，这对世界杯意味着什么？",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 71,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
-      "summaryZh": "中文翻译：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
+      "heat": 68,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United ...",
+      "summaryZh": "中文翻译：牙买加队表现出色，雷鬼女郎队攻入队史首球并战胜美国队。有条不紊、沉着冷静的牙买加队攻入队史对阵美国队的首粒进球……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "titleZh": "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 87,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
-      "summaryZh": "中文翻译：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast"
+          "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup"
         }
       ],
       "accounts": [
@@ -502,9 +434,9 @@
           "why": "足球短视频和球星热点二创"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
         },
         {
           "name": "@Alwys_ChsngFPL",
@@ -514,31 +446,167 @@
       ]
     },
     {
-      "platform": "facebook",
-      "title": "社区话题：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-      "titleZh": "社区话题：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 90,
+      "platform": "tiktok",
+      "title": "短视频趋势：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+      "titleZh": "短视频趋势：“有毒”和“荒谬”：糟糕的表现正在加深曼联球迷的末日感",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 68,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
-      "summaryZh": "中文翻译：Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questio...",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "summary": "公开来源显示该议题正在发酵：Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 1...",
+      "summaryZh": "中文翻译：在老特拉福德的看台上，愤怒情绪正在蔓延，两场连续的4-0失利加剧了有关降级的讨论。在英超联赛的12场比赛中，曼联处于令人沮丧的第1……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom"
         }
       ],
       "accounts": [
         {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
         },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
+      "titleZh": "社区话题：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 81,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
+      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "社区话题：南安普敦在“偷拍门”对决中获胜，剑桥联队痛宰彼得堡联队：足球周刊——播客",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 85,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
+      "summaryZh": "中文翻译：George Elek、Ali Maxwell和Will Unwin将与Max Rushden一起参与英格兰足球联赛（EFL）的《足球周刊》特别节目。在Apple Podcasts上评分、评论、分享，并通过电子邮件加入讨论。在播客中……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
+      "titleZh": "社区话题：“有毒”和“荒谬”：糟糕的表现正在加深曼联球迷的末日感",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 71,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 1...",
+      "summaryZh": "中文翻译：在老特拉福德的看台上，愤怒情绪正在蔓延，两场连续的4-0失利加剧了有关降级的讨论。在英超联赛的12场比赛中，曼联处于令人沮丧的第1……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Haloti Ngata: Super Bowl champion died at 42 after apparent heart attack",
+      "titleZh": "社区话题：哈洛蒂·恩加塔：超级碗冠军在疑似心脏病发作后去世，享年42岁",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 68,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Yahoo Sports obtains audio of dispatch call Ravens: ‘One of the greatest to wear a Baltimore uniform’ Haloti Ngata, the formidably talented defensive tackle who won a Super Bowl with the Bal...",
+      "summaryZh": "中文翻译：Yahoo体育获得了调度通话的音频。乌鸦队：“身穿巴尔的摩队服的最伟大球员之一”哈洛蒂·恩加塔（Haloti Ngata）是一位才华横溢的防守截锋，他曾随巴尔的摩队赢得过超级碗……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/01/haloti-ngata-death-baltimore-ravens-nfl"
+        }
+      ],
+      "accounts": [
         {
           "name": "@lifeof_scoop",
           "followers": "<10万需复核",
           "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         },
         {
           "name": "@ImKushanK",
@@ -546,163 +614,95 @@
           "why": "AI 自动化教学和工具演示"
         }
       ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’",
-      "titleZh": "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 73,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：As tech, travel and banking failures sweep the US, analysts and cyber-security directors discuss AI, underfunding and what keeps them up at night Grounded flights. Bank websites crashing. Mi...",
-      "summaryZh": "中文翻译：As tech, travel and banking failures sweep the US, analysts and cyber-security directors discuss AI, underfunding and what keeps them up at night Grounded flights. Bank websites crashing. Mi...",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/23/tech-outages-security-experts"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
-      "titleZh": "社区话题：A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 74,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Elon Musk and Sam Altman among those rejoicing but Google, Meta and Apple chiefs have declined to weigh in The phrase “return of the king” rippled across social media on Monday. A vocal subs...",
-      "summaryZh": "中文翻译：Elon Musk and Sam Altman among those rejoicing but Google, Meta and Apple chiefs have declined to weigh in The phrase “return of the king” rippled across social media on Monday. A vocal subs...",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        }
-      ]
     }
   ],
   "audienceMap": {
+    "实时讨论：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "实时讨论：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
     "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’": {
+    "实时讨论：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Jason Wilcox leaves Manchester United after heavy criticism from fans": {
+    "实时讨论：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：The 2035 Women’s World Cup has huge potential for women and girls in UK": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：Ousmane Dembélé quietly becomes the main man after long journey to the top": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "视觉热点：Ukraine v England: Women’s World Cup playoff first leg – live": {
+    "视觉热点：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more": {
+    "视觉热点：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy": {
+    "视觉热点：Britons should open two bank accounts in case of AI cyber-attacks, says minister": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Alejandro Garnacho and the curious case of Aston Villa’s outcast loanees | Ben Fisher": {
+    "视觉热点：A.I. Is His Wingman": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    },
+    "短视频趋势：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
+    "短视频趋势：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
     "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Fair-weather Silicon Valley pivots away from the right after blue wave: ‘I’m not Maga’": {
+    "短视频趋势：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：The 2035 Women’s World Cup has huge potential for women and girls in UK": {
+    "短视频趋势：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Ousmane Dembélé quietly becomes the main man after long journey to the top": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
-    "短视频趋势：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    "社区话题：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
     "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy": {
+    "社区话题：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：How freaked out should we be? After mass outages, experts tell us how close we are to ‘doomsday’": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
-    },
-    "社区话题：A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet": {
+    "社区话题：Haloti Ngata: Super Bowl champion died at 42 after apparent heart attack": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
