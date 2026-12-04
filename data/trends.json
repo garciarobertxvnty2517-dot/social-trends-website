@@ -1,34 +1,102 @@
 {
-  "generatedAt": "2026-12-02T22:44:20.390786+00:00",
-  "generatedAtBeijing": "2026-12-03 06:44",
+  "generatedAt": "2026-12-04T02:00:11.743497+00:00",
+  "generatedAtBeijing": "2026-12-04 10:00",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
-      "title": "实时讨论：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
-      "titleZh": "实时讨论：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
+      "title": "实时讨论：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "titleZh": "实时讨论：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 72,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
-      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "heat": 91,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成、可能被用于“金融诈骗”的虚假广告。",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
         }
       ],
       "accounts": [
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
+      "titleZh": "实时讨论：哈维·阿隆索拯救了曼联的保级战 |《足球周刊》– 视频",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 74,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by John Brewin , Nicky Bandini and Seb Hutchinson after a night of late drama in the Premier League and yet another loss for Manchester United who were moments away fro...",
+      "summaryZh": "中文翻译：在英超联赛经历了一场深夜戏剧性比赛，以及曼联距离……仅差几分钟却又一次失利之后，约翰·布鲁因、尼基·班迪尼和塞布·哈钦森加入了麦克斯·拉什登的节目。",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@igoeLFC",
           "followers": "<10万需复核",
           "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "titleZh": "实时讨论：欧洲足球：巴塞罗那大胜拉科鲁尼亚，多特蒙德不敌勒沃库森",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 76,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
+      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森，科莫完胜尤文图斯，那不勒斯被萨索洛逼平，拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         },
         {
           "name": "@goalflexo",
@@ -39,44 +107,10 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
-      "titleZh": "实时讨论：欧洲足球：巴塞罗那大胜拉科鲁尼亚，多特蒙德不敌勒沃库森",
+      "title": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
+      "titleZh": "实时讨论：南安普敦在“偷拍门”对决中获胜，剑桥大学大胜彼得堡联：足球周刊——播客",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 78,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
-      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森科莫完胜尤文图斯，那不勒斯被萨索洛逼平拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "titleZh": "实时讨论：南安普敦在“偷拍门”对决中获胜，剑桥联队痛宰彼得堡联队：足球周刊——播客",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 80,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
       "summaryZh": "中文翻译：George Elek、Ali Maxwell和Will Unwin将与Max Rushden一起参与英格兰足球联赛（EFL）的《足球周刊》特别节目。在Apple Podcasts上评分、评论、分享，并通过电子邮件加入讨论。在播客中……",
@@ -89,73 +123,10 @@
       ],
       "accounts": [
         {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         },
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "titleZh": "实时讨论：表现低迷的美国女足国家队以 0-1 输给牙买加队：出了什么问题，这对世界杯意味着什么？",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 73,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United ...",
-      "summaryZh": "中文翻译：牙买加队表现出色，雷鬼女郎队攻入队史首球并战胜美国队。有条不紊、沉着冷静的牙买加队攻入队史对阵美国队的首粒进球……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
-      "titleZh": "实时讨论：“有毒”和“荒谬”：糟糕的表现正在加深曼联球迷的末日感",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 68,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 1...",
-      "summaryZh": "中文翻译：在老特拉福德的看台上，愤怒情绪正在蔓延，两场连续的4-0失利加剧了有关降级的讨论。在英超联赛的12场比赛中，曼联处于令人沮丧的第1……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom"
-        }
-      ],
-      "accounts": [
         {
           "name": "@igoeLFC",
           "followers": "<10万需复核",
@@ -165,6 +136,35 @@
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：The Chiefs have long been at ease with moral risk. Justin Tucker’s signing is a whole new level | Alex Kirshner",
+      "titleZh": "实时讨论：酋长队长期以来对道德风险都习以为常。贾斯汀·塔克的签约达到了一个全新的水平 | Alex Kirshner",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 69,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Kansas City are willing to give opportunities to players with dubious off-field histories. Their move for a new kicker almost seems like provocation though I have long liked the idea of Andy...",
+      "summaryZh": "中文翻译：堪萨斯城愿意给那些场外经历有污点的球员机会。他们引进新踢球手的举动几乎像是挑衅，不过我一直很喜欢安迪的这个想法……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/03/justin-tucker-kansas-city-chiefs-kicker"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@Alwys_ChsngFPL",
@@ -175,35 +175,35 @@
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
-      "titleZh": "视觉热点：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
+      "title": "视觉热点：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "titleZh": "视觉热点：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 72,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
-      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "heat": 85,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成、可能被用于“金融诈骗”的虚假广告。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
         }
       ],
       "accounts": [
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
         },
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@TacticsJournal",
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
         }
       ]
     },
@@ -215,7 +215,7 @@
       "heat": 72,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
-      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森科莫完胜尤文图斯，那不勒斯被萨索洛逼平拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
+      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森，科莫完胜尤文图斯，那不勒斯被萨索洛逼平，拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -243,30 +243,30 @@
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：Britons should open two bank accounts in case of AI cyber-attacks, says minister",
-      "titleZh": "视觉热点：英国大臣表示，英国人应开立两个银行账户，以防人工智能网络攻击",
+      "title": "视觉热点：EU accuses Meta of failing to protect users of its sites from scam ads",
+      "titleZh": "视觉热点：欧盟指控Meta未能保护其网站用户免受诈骗广告的侵害",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 81,
+      "heat": 69,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselve...",
-      "summaryZh": "中文翻译：在政府警告英国人储备食物和水之后，Kanishka Narayan敦促公众在经济上保护自己，英国人应考虑开设两个银行账户来保护自己……",
+      "summary": "公开来源显示该议题正在发酵：European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’ EU authorities have accused the owner of Facebook and Instagram of failing t...",
+      "summaryZh": "中文翻译：欧盟委员会表示，Facebook和Instagram的所有者让用户面临“遭受严重经济损失的风险”。欧盟监管机构指控Facebook和Instagram的所有者未能……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
           "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
+          "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
         }
       ],
       "accounts": [
         {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
           "name": "@Ivy_Dinma",
           "followers": "约1.2万-5万",
           "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         },
         {
           "name": "@Bennettxai",
@@ -283,7 +283,7 @@
       "heat": 74,
       "sentiment": "high",
       "summary": "公开来源显示该议题正在发酵：To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?",
-      "summaryZh": "中文翻译：为了找到人生伴侣，一位曼哈顿男子使用聊天机器人和人工智能代理来完善自己的约会资料、规划约会并分析他秘密录制的谈话。有什么理由不爱呢？",
+      "summaryZh": "中文翻译：为了找到人生伴侣，一位曼哈顿男子利用聊天机器人和人工智能代理来完善自己的约会资料、规划约会并分析他秘密录制的对话。有什么理由不爱呢？",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -311,25 +311,59 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
-      "titleZh": "短视频趋势：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
+      "title": "短视频趋势：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "titleZh": "短视频趋势：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 79,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
-      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
+      "heat": 92,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成、可能被用于“金融诈骗”的虚假广告。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
         }
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
+      "titleZh": "短视频趋势：哈维·阿隆索拯救了曼联的保级战 |《足球周刊》– 视频",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 77,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by John Brewin , Nicky Bandini and Seb Hutchinson after a night of late drama in the Premier League and yet another loss for Manchester United who were moments away fro...",
+      "summaryZh": "中文翻译：在英超联赛经历了一场深夜戏剧性比赛，以及曼联距离……仅差几分钟却又一次失利之后，约翰·布鲁因、尼基·班迪尼和塞布·哈钦森加入了麦克斯·拉什登的节目。",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
         },
         {
           "name": "@TacticsJournal",
@@ -337,9 +371,9 @@
           "why": "战术拆解和长图文表达"
         },
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
@@ -348,10 +382,10 @@
       "title": "短视频趋势：European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
       "titleZh": "短视频趋势：欧洲足球：巴塞罗那大胜拉科鲁尼亚，多特蒙德不敌勒沃库森",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 88,
+      "heat": 86,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riaz...",
-      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森科莫完胜尤文图斯，那不勒斯被萨索洛逼平拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
+      "summaryZh": "中文翻译：拉科鲁尼亚 1-5 巴塞罗那，多特蒙德 1-2 勒沃库森，科莫完胜尤文图斯，那不勒斯被萨索洛逼平，拉菲尼亚在下半场上演帽子戏法，巴塞罗那在里亚索球场以 5-1 大胜拉科鲁尼亚。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -361,28 +395,28 @@
       ],
       "accounts": [
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@TacticsJournal",
+          "name": "@igoeLFC",
           "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "why": "垂直球迷号标题和情绪表达"
         },
         {
-          "name": "@marfawe",
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
           "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "why": "足球短视频和球星热点二创"
         }
       ]
     },
     {
       "platform": "tiktok",
       "title": "短视频趋势：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "titleZh": "短视频趋势：南安普敦在“偷拍门”对决中获胜，剑桥联队痛宰彼得堡联队：足球周刊——播客",
+      "titleZh": "短视频趋势：南安普敦在“偷拍门”对决中获胜，剑桥大学大胜彼得堡联：足球周刊——播客",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 72,
+      "heat": 70,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
       "summaryZh": "中文翻译：George Elek、Ali Maxwell和Will Unwin将与Max Rushden一起参与英格兰足球联赛（EFL）的《足球周刊》特别节目。在Apple Podcasts上评分、评论、分享，并通过电子邮件加入讨论。在播客中……",
@@ -395,9 +429,9 @@
       ],
       "accounts": [
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         },
         {
           "name": "@marfawe",
@@ -405,120 +439,120 @@
           "why": "世界杯图文梗和球迷口吻"
         },
         {
-          "name": "@TacticsJournal",
+          "name": "@igoeLFC",
           "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "why": "垂直球迷号标题和情绪表达"
         }
       ]
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "titleZh": "短视频趋势：表现低迷的美国女足国家队以 0-1 输给牙买加队：出了什么问题，这对世界杯意味着什么？",
+      "title": "短视频趋势：The Chiefs have long been at ease with moral risk. Justin Tucker’s signing is a whole new level | Alex Kirshner",
+      "titleZh": "短视频趋势：酋长队长期以来对道德风险都习以为常。贾斯汀·塔克的签约达到了一个全新的水平 | Alex Kirshner",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 68,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United ...",
-      "summaryZh": "中文翻译：牙买加队表现出色，雷鬼女郎队攻入队史首球并战胜美国队。有条不紊、沉着冷静的牙买加队攻入队史对阵美国队的首粒进球……",
+      "heat": 69,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Kansas City are willing to give opportunities to players with dubious off-field histories. Their move for a new kicker almost seems like provocation though I have long liked the idea of Andy...",
+      "summaryZh": "中文翻译：堪萨斯城愿意给那些场外经历有污点的球员机会。他们引进新踢球手的举动几乎像是挑衅，不过我一直很喜欢安迪的这个想法……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup"
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/03/justin-tucker-kansas-city-chiefs-kicker"
         }
       ],
       "accounts": [
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
         {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
         },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "titleZh": "社区话题：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 80,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
+      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成、可能被用于“金融诈骗”的虚假广告。",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        },
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video",
+      "titleZh": "社区话题：哈维·阿隆索拯救了曼联的保级战 |《足球周刊》– 视频",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 80,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by John Brewin , Nicky Bandini and Seb Hutchinson after a night of late drama in the Premier League and yet another loss for Manchester United who were moments away fro...",
+      "summaryZh": "中文翻译：在英超联赛经历了一场深夜戏剧性比赛，以及曼联距离……仅差几分钟却又一次失利之后，约翰·布鲁因、尼基·班迪尼和塞布·哈钦森加入了麦克斯·拉什登的节目。",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/video/2026/dec/03/xabi-alonso-saved-and-manchester-uniteds-relegation-battle-football-weekly-video"
+        }
+      ],
+      "accounts": [
         {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
         },
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
-      "titleZh": "短视频趋势：“有毒”和“荒谬”：糟糕的表现正在加深曼联球迷的末日感",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 68,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 1...",
-      "summaryZh": "中文翻译：在老特拉福德的看台上，愤怒情绪正在蔓延，两场连续的4-0失利加剧了有关降级的讨论。在英超联赛的12场比赛中，曼联处于令人沮丧的第1……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial",
-      "titleZh": "社区话题：《卫报》对体育赛事氛围政治的观点：让球迷制造声浪 | 社论",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 81,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Frustration at US-style razzmatazz is leading to a backlash among some fans. Supporters need space to create their own matchday experience The prosperous Italian city of Modena is well known...",
-      "summaryZh": "中文翻译：对美国式喧嚣的失望情绪正在引发一些球迷的反弹。球迷需要有空间来打造自己的比赛日体验。繁华的意大利城市摩德纳以……而闻名。",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-the-politics-of-atmosphere-in-sport-let-the-fans-bring-the-noise"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
     {
       "platform": "facebook",
       "title": "社区话题：Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast",
-      "titleZh": "社区话题：南安普敦在“偷拍门”对决中获胜，剑桥联队痛宰彼得堡联队：足球周刊——播客",
+      "titleZh": "社区话题：南安普敦在“偷拍门”对决中获胜，剑桥大学大胜彼得堡联：足球周刊——播客",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 85,
+      "heat": 83,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by George Elek , Ali Maxwell and Will Unwin for an EFL special of Football Weekly Rate, review, share on Apple Podcasts and join the conversation on email . On the podc...",
       "summaryZh": "中文翻译：George Elek、Ali Maxwell和Will Unwin将与Max Rushden一起参与英格兰足球联赛（EFL）的《足球周刊》特别节目。在Apple Podcasts上评分、评论、分享，并通过电子邮件加入讨论。在播客中……",
@@ -536,73 +570,34 @@
           "why": "Fantasy football 数据和差异化选题"
         },
         {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
         }
       ]
     },
     {
       "platform": "facebook",
-      "title": "社区话题：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
-      "titleZh": "社区话题：“有毒”和“荒谬”：糟糕的表现正在加深曼联球迷的末日感",
+      "title": "社区话题：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "titleZh": "社区话题：罗比·萨维奇可以从剑桥击败彼得堡联队一事中走出来了，但我还在回味这场胜利 | 马克斯·拉什登",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 71,
+      "heat": 82,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 1...",
-      "summaryZh": "中文翻译：在老特拉福德的看台上，愤怒情绪正在蔓延，两场连续的4-0失利加剧了有关降级的讨论。在英超联赛的12场比赛中，曼联处于令人沮丧的第1……",
+      "summary": "公开来源显示该议题正在发酵：Peterborough manager was presenting 606 the day after Cambridge’s first win at their arch-rivals in 32 years, which suits me just fine Until last weekend, Cambridge United hadn’t won at thei...",
+      "summaryZh": "中文翻译：剑桥联队32年来首次在与宿敌的比赛中获胜的第二天，彼得伯勒的主教练在606节目中亮相，这正合我意。直到上周末，剑桥联队才在……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom"
+          "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough"
         }
       ],
       "accounts": [
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：Haloti Ngata: Super Bowl champion died at 42 after apparent heart attack",
-      "titleZh": "社区话题：哈洛蒂·恩加塔：超级碗冠军在疑似心脏病发作后去世，享年42岁",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 68,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Yahoo Sports obtains audio of dispatch call Ravens: ‘One of the greatest to wear a Baltimore uniform’ Haloti Ngata, the formidably talented defensive tackle who won a Super Bowl with the Bal...",
-      "summaryZh": "中文翻译：Yahoo体育获得了调度通话的音频。乌鸦队：“身穿巴尔的摩队服的最伟大球员之一”哈洛蒂·恩加塔（Haloti Ngata）是一位才华横溢的防守截锋，他曾随巴尔的摩队赢得过超级碗……",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/dec/01/haloti-ngata-death-baltimore-ravens-nfl"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
         {
           "name": "@marcinteodoru",
           "followers": "约4.1万",
@@ -612,12 +607,22 @@
           "name": "@ImKushanK",
           "followers": "约5万",
           "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
         }
       ]
     }
   ],
   "audienceMap": {
-    "实时讨论：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+    "实时讨论：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "实时讨论：Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -632,17 +637,12 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?": {
+    "实时讨论：The Chiefs have long been at ease with moral risk. Justin Tucker’s signing is a whole new level | Alex Kirshner": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "视觉热点：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+    "视觉热点：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -652,7 +652,7 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Britons should open two bank accounts in case of AI cyber-attacks, says minister": {
+    "视觉热点：EU accuses Meta of failing to protect users of its sites from scam ads": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -662,7 +662,12 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "短视频趋势：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+    "短视频趋势：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
+    "短视频趋势：Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -677,17 +682,17 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?": {
+    "短视频趋势：The Chiefs have long been at ease with moral risk. Justin Tucker’s signing is a whole new level | Alex Kirshner": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    "社区话题：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：The Guardian view on the politics of atmosphere in sport: let the fans bring the noise | Editorial": {
+    "社区话题：Xabi Alonso saved and Manchester United’s relegation battle | Football Weekly – video": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
@@ -697,12 +702,7 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
-    },
-    "社区话题：Haloti Ngata: Super Bowl champion died at 42 after apparent heart attack": {
+    "社区话题：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
