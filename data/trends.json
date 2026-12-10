@@ -1,85 +1,51 @@
 {
-  "generatedAt": "2026-12-09T12:47:09.055769+00:00",
-  "generatedAtBeijing": "2026-12-09 20:47",
+  "generatedAt": "2026-12-10T15:23:41.754356+00:00",
+  "generatedAtBeijing": "2026-12-10 23:23",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
-      "title": "实时讨论：Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-      "titleZh": "实时讨论：尼克·克莱格呼吁部长们保护儿童免受“欺骗”用户的AI聊天机器人之害",
+      "title": "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video",
+      "titleZh": "实时讨论：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀 | 每周足球——视频",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 85,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect ...",
-      "summaryZh": "中文翻译：前副总理警告称，大多数聊天机器人都绕过了社交媒体的禁令，因此孩子们可能会误以为自己正在与一个“有血有肉的活人”交谈，这非常危险。部长们必须紧急立法来保护……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-      "titleZh": "实时讨论：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 89,
+      "heat": 86,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
-      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成的虚假广告，这些广告可能被用于“金融诈骗”。",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一同讨论……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
-          "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/video/2026/dec/10/arsenal-left-in-a-daze-by-madrid-and-portos-late-double-in-liverpool-football-weekly-video"
         }
       ],
       "accounts": [
         {
-          "name": "@ImKushanK",
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@elliottvenis",
           "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
+          "why": "足球/体育预测类内容节奏"
         }
       ]
     },
     {
       "platform": "x",
       "title": "实时讨论：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-      "titleZh": "实时讨论：英格兰和爱尔兰共和国锁定世界杯参赛资格——女子足球周报",
+      "titleZh": "实时讨论：英格兰和爱尔兰共和国锁定世界杯参赛资格——《女子足球周刊》",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
+      "heat": 86,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
-      "summaryZh": "中文翻译：Faye Carruthers与Suzy Wrack、Emma Sanders和Sophie Downey一起讨论英格兰和爱尔兰共和国的世界杯预选赛。英格兰即将前往巴西！英格兰女足……",
+      "summaryZh": "中文翻译：Faye Carruthers与Suzy Wrack、Emma Sanders和Sophie Downey一起讨论英格兰和爱尔兰共和国的世界杯预选赛。英格兰将前往巴西！英格兰女足……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -89,14 +55,14 @@
       ],
       "accounts": [
         {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
         },
         {
           "name": "@marfawe",
@@ -107,35 +73,35 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "titleZh": "实时讨论：TikTok上9个网红的广告因宣称可用于考试而被禁，这些广告推广的是人工智能学习工具",
+      "title": "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
+      "titleZh": "实时讨论：阿森纳被马德里队打得晕头转向，波尔图队在利物浦上演绝杀：足球周刊特别版——播客",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 86,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have...",
-      "summaryZh": "中文翻译：ASA表示，这些推广活动没有明确说明其为广告，并且对考试成绩作出了误导性陈述。一系列在TikTok上推广学生用人工智能学习工具的网红广告……",
+      "heat": 72,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一同讨论……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/10/arsenal-real-madrid-liverpool-porto-football-weekly-extra-podcast"
         }
       ],
       "accounts": [
         {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
         },
         {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
@@ -144,10 +110,10 @@
       "title": "实时讨论：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
       "titleZh": "实时讨论：“欢乐之地沦为战场”：大马士革的阿巴辛体育场能否重建？",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 85,
+      "heat": 87,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
-      "summaryZh": "中文翻译：巴沙尔·阿萨德政权垮台两年后，包括前裁判贾马勒·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。这里是裁判贾马……",
+      "summaryZh": "中文翻译：巴沙尔·阿萨德倒台两年后，包括前裁判贾马尔·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。裁判贾马尔……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -162,9 +128,9 @@
           "why": "足球/体育预测类内容节奏"
         },
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         },
         {
           "name": "@TacticsJournal",
@@ -174,48 +140,48 @@
       ]
     },
     {
-      "platform": "instagram",
-      "title": "视觉热点：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-      "titleZh": "视觉热点：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 85,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
-      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成的虚假广告，这些广告可能被用于“金融诈骗”。",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "platform": "x",
+      "title": "实时讨论：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "titleZh": "实时讨论：罗比·萨维奇可以从剑桥击败彼得堡联队一事中走出来了，但我还在回味这场胜利 | 马克斯·拉什登",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 71,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Peterborough manager was presenting 606 the day after Cambridge’s first win at their arch-rivals in 32 years, which suits me just fine Until last weekend, Cambridge United hadn’t won at thei...",
+      "summaryZh": "中文翻译：彼得伯勒的主教练在剑桥32年来首次战胜宿敌的第二天出现在606节目中，这正合我意。直到上周末，剑桥联队才在……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
-          "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough"
         }
       ],
       "accounts": [
         {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
-        },
-        {
           "name": "@exploraX_",
           "followers": "<10万需复核",
           "why": "AI 自动化和增长观点"
+        },
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
+        },
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：Football Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers",
-      "titleZh": "视觉热点：足球日报 | 从“奥卡多德比”到“莫耶斯杯”，足总杯抽签结果出炉",
+      "titleZh": "视觉热点：足球日报 | 从“奥卡多德比”到“莫耶斯杯”，足总杯抽签结果令人瞩目",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 74,
+      "heat": 76,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action lacked much sparkle. Wimb...",
-      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！由于赛事安排过于分散，且几乎没有爆冷门的情况，周末的足总杯第二轮比赛缺乏亮点。温布...",
+      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！由于赛事安排过于分散，且几乎没有爆冷情况，本周末的足总杯第二轮赛事缺乏亮点。温布...",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -225,48 +191,14 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
         },
         {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
-      "titleZh": "视觉热点：2027年女足世界杯实力排名：西班牙领跑，美国表现不稳",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 79,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：How the 29 qualified countries are shaping up before Friday’s draw in Rio de Janeiro An emphatic 4-0 home win over England in June ensured automatic qualification for the world champions at ...",
-      "summaryZh": "中文翻译：在周五于里约热内卢举行的抽签仪式之前，29支已获参赛资格的球队的备战情况如何6月份在主场以4-0大胜英格兰，让卫冕冠军……",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
         },
         {
           "name": "@Alwys_ChsngFPL",
@@ -280,10 +212,10 @@
       "title": "视觉热点：Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
       "titleZh": "视觉热点：《储物猎人模拟器》评测——垃圾中可能隐藏着哪些游戏财富？",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 84,
+      "heat": 88,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and ex...",
-      "summaryZh": "中文翻译：PC、Playstation 5、Xbox；Raccoons Studio/Astragon Entertainment这款最新推出的工作模拟游戏让您在购买、分拣、销售和……的过程中，体验2010年代真人秀节目的幻想。",
+      "summaryZh": "中文翻译：PC、Playstation 5、Xbox；Raccoons Studio/Astragon Entertainment 这款最新推出的工作模拟游戏让您在购买、分拣、销售和……的过程中，体验2010年代真人秀节目的幻想。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -293,14 +225,14 @@
       ],
       "accounts": [
         {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
           "name": "@ImKushanK",
           "followers": "约5万",
           "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
         },
         {
           "name": "@marcinteodoru",
@@ -310,53 +242,223 @@
       ]
     },
     {
-      "platform": "tiktok",
-      "title": "短视频趋势：Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-      "titleZh": "短视频趋势：尼克·克莱格呼吁部长们保护儿童免受“欺骗”用户的AI聊天机器人之害",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "platform": "instagram",
+      "title": "视觉热点：The Public Interrogation of Jensen Huang",
+      "titleZh": "视觉热点：对黄仁勋的公开质询",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 74,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect ...",
-      "summaryZh": "中文翻译：前副总理警告称，大多数聊天机器人都绕过了社交媒体的禁令，因此孩子们可能会误以为自己正在与一个“有血有肉的活人”交谈，这非常危险。部长们必须紧急立法来保护……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
+      "summaryZh": "中文翻译：Nvidia 重新上任的首席执行官黄仁勋（Huang）面临了大约三个小时的激烈质询。以下是事情的经过。",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
+          "label": "NYTimes Technology",
+          "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
         }
       ],
       "accounts": [
         {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
+          "name": "@nathanallebach",
+          "followers": "约5万",
+          "why": "社媒观点和品牌人格化"
         },
         {
           "name": "@Ivy_Dinma",
           "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
+          "why": "业务运营和 AI 营销观点"
+        },
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操拆解"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：David Squires on … protests and problems for Manchester’s mega-clubs",
+      "titleZh": "视觉热点：大卫·斯奎尔斯谈……曼彻斯特豪门俱乐部的抗议活动和问题",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 82,
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in our Print Shop David’s...",
+      "summaryZh": "中文翻译：我们的漫画家度过了一个紧张的周末，曼联球迷封锁了自家球队的大巴，同时曼城违规案的完整判决也公布了。在我们的印刷店购买漫画作品。大卫的……",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/picture/2026/dec/08/david-squires-on-protests-problems-manchester-united-city-mega-clubs"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "业务运营和 AI 营销观点"
+        },
+        {
+          "name": "@nathanallebach",
+          "followers": "约5万",
+          "why": "社媒观点和品牌人格化"
+        },
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操拆解"
         }
       ]
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-      "titleZh": "短视频趋势：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
+      "title": "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video",
+      "titleZh": "短视频趋势：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀 | 每周足球——视频",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 90,
+      "heat": 82,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
-      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成的虚假广告，这些广告可能被用于“金融诈骗”。",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一同讨论……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
-          "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/video/2026/dec/10/arsenal-left-in-a-daze-by-madrid-and-portos-late-double-in-liverpool-football-weekly-video"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+      "titleZh": "短视频趋势：英格兰和爱尔兰共和国锁定世界杯参赛资格——《女子足球周刊》",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 88,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
+      "summaryZh": "中文翻译：Faye Carruthers与Suzy Wrack、Emma Sanders和Sophie Downey一起讨论英格兰和爱尔兰共和国的世界杯预选赛。英格兰将前往巴西！英格兰女足……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
+      "titleZh": "短视频趋势：阿森纳被马德里队打得晕头转向，波尔图队在利物浦上演绝杀：足球周刊特别版——播客",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 88,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一同讨论……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/10/arsenal-real-madrid-liverpool-porto-football-weekly-extra-podcast"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "titleZh": "短视频趋势：“欢乐之地沦为战场”：大马士革的阿巴辛体育场能否重建？",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 69,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
+      "summaryZh": "中文翻译：巴沙尔·阿萨德倒台两年后，包括前裁判贾马尔·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。裁判贾马尔……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "titleZh": "短视频趋势：罗比·萨维奇可以从剑桥击败彼得堡联队一事中走出来了，但我还在回味这场胜利 | 马克斯·拉什登",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 70,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Peterborough manager was presenting 606 the day after Cambridge’s first win at their arch-rivals in 32 years, which suits me just fine Until last weekend, Cambridge United hadn’t won at thei...",
+      "summaryZh": "中文翻译：彼得伯勒的主教练在剑桥32年来首次战胜宿敌的第二天出现在606节目中，这正合我意。直到上周末，剑桥联队才在……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough"
         }
       ],
       "accounts": [
@@ -378,83 +480,15 @@
       ]
     },
     {
-      "platform": "tiktok",
-      "title": "短视频趋势：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-      "titleZh": "短视频趋势：英格兰和爱尔兰共和国锁定世界杯参赛资格——女子足球周报",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 86,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
-      "summaryZh": "中文翻译：Faye Carruthers与Suzy Wrack、Emma Sanders和Sophie Downey一起讨论英格兰和爱尔兰共和国的世界杯预选赛。英格兰即将前往巴西！英格兰女足……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "titleZh": "短视频趋势：TikTok上9个网红的广告因宣称可用于考试而被禁，这些广告推广的是人工智能学习工具",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 85,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have...",
-      "summaryZh": "中文翻译：ASA表示，这些推广活动没有明确说明其为广告，并且对考试成绩作出了误导性陈述。一系列在TikTok上推广学生用人工智能学习工具的网红广告……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
-      "titleZh": "短视频趋势：“欢乐之地沦为战场”：大马士革的阿巴辛体育场能否重建？",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 68,
+      "platform": "facebook",
+      "title": "社区话题：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "titleZh": "社区话题：“欢乐之地沦为战场”：大马士革的阿巴辛体育场能否重建？",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 79,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
-      "summaryZh": "中文翻译：巴沙尔·阿萨德政权垮台两年后，包括前裁判贾马勒·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。这里是裁判贾马……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "summaryZh": "中文翻译：巴沙尔·阿萨德倒台两年后，包括前裁判贾马尔·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。裁判贾马尔……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Football",
@@ -463,9 +497,9 @@
       ],
       "accounts": [
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         },
         {
           "name": "@igoeLFC",
@@ -473,26 +507,94 @@
           "why": "垂直球迷号标题和情绪表达"
         },
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         }
       ]
     },
     {
       "platform": "facebook",
-      "title": "社区话题：Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users",
-      "titleZh": "社区话题：尼克·克莱格呼吁部长们保护儿童免受“欺骗”用户的AI聊天机器人之害",
+      "title": "社区话题：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden",
+      "titleZh": "社区话题：罗比·萨维奇可以从剑桥击败彼得堡联队一事中走出来了，但我还在回味这场胜利 | 马克斯·拉什登",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 73,
+      "heat": 86,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect ...",
-      "summaryZh": "中文翻译：前副总理警告称，大多数聊天机器人都绕过了社交媒体的禁令，因此孩子们可能会误以为自己正在与一个“有血有肉的活人”交谈，这非常危险。部长们必须紧急立法来保护……",
+      "summary": "公开来源显示该议题正在发酵：Peterborough manager was presenting 606 the day after Cambridge’s first win at their arch-rivals in 32 years, which suits me just fine Until last weekend, Cambridge United hadn’t won at thei...",
+      "summaryZh": "中文翻译：彼得伯勒的主教练在剑桥32年来首次战胜宿敌的第二天出现在606节目中，这正合我意。直到上周末，剑桥联队才在……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/03/robbie-savage-cambridge-peterborough"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+      "titleZh": "社区话题：撇开卡通人物不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 81,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
+      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 负于皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的存在。曾经有一个梦想，那就是阿森……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+      "titleZh": "社区话题：澳大利亚实施“全球领先”的社交媒体禁令已有一年，发生了哪些变化？这取决于你问的是谁",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 76,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered Get our breaking news email , free app or daily news podcast Add...",
+      "summaryZh": "中文翻译：通信部长Anika Wells表示，该禁令正在产生“实实在在的影响”，但对于一些青少年来说，这一变化几乎没有引起注意。订阅我们的突发新闻电子邮件、免费应用程序或每日新闻播客。添加……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask"
         }
       ],
       "accounts": [
@@ -512,117 +614,10 @@
           "why": "AI 营销和业务运营内容"
         }
       ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
-      "titleZh": "社区话题：Meta被勒令保护用户免受Instagram和Facebook上的A.I.诈骗",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 78,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
-      "summaryZh": "中文翻译：欧盟官员表示，这家科技巨头没有妥善处理由人工智能生成的虚假广告，这些广告可能被用于“金融诈骗”。",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "titleZh": "社区话题：TikTok上9个网红的广告因宣称可用于考试而被禁，这些广告推广的是人工智能学习工具",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 85,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have...",
-      "summaryZh": "中文翻译：ASA表示，这些推广活动没有明确说明其为广告，并且对考试成绩作出了误导性陈述。一系列在TikTok上推广学生用人工智能学习工具的网红广告……",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
-      "titleZh": "社区话题：“欢乐之地沦为战场”：大马士革的阿巴辛体育场能否重建？",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 73,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
-      "summaryZh": "中文翻译：巴沙尔·阿萨德政权垮台两年后，包括前裁判贾马勒·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。这里是裁判贾马……",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
     }
   ],
   "audienceMap": {
-    "实时讨论：Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
+    "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -632,7 +627,7 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Nine influencer ads on TikTok promoting AI study tools banned over exam claims": {
+    "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -642,17 +637,12 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "视觉热点：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    "实时讨论：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
     "视觉热点：Football Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "视觉热点：Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -662,12 +652,17 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "短视频趋势：Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    "视觉热点：The Public Interrogation of Jensen Huang": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "短视频趋势：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
+    "视觉热点：David Squires on … protests and problems for Manchester’s mega-clubs": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    },
+    "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -677,7 +672,7 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Nine influencer ads on TikTok promoting AI study tools banned over exam claims": {
+    "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -687,22 +682,27 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "社区话题：Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
-    },
-    "社区话题：Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
-    },
-    "社区话题：Nine influencer ads on TikTok promoting AI study tools banned over exam claims": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    "短视频趋势：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
     "社区话题：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：Robbie Savage can move on from Cambridge beating Posh but I’m still enjoying it | Max Rushden": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
