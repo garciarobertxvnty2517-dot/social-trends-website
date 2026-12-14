@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-13T14:27:38.497008+00:00",
-  "generatedAtBeijing": "2026-12-13 22:27",
+  "generatedAt": "2026-12-14T15:39:43.114964+00:00",
+  "generatedAtBeijing": "2026-12-14 23:39",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
       "title": "实时讨论：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "实时讨论：随着郊区俱乐部的蓬勃发展，澳A联正陷入困境。澳大利亚足球能承受得起忽视自身潜力的后果吗？| Joey Lynch",
+      "titleZh": "实时讨论：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 76,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
+      "summaryZh": "中文翻译：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -39,47 +39,13 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video",
-      "titleZh": "实时讨论：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀 | 每周足球——视频",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
-      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/video/2026/dec/10/arsenal-left-in-a-daze-by-madrid-and-portos-late-double-in-liverpool-football-weekly-video"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        }
-      ]
-    },
-    {
-      "platform": "x",
       "title": "实时讨论：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-      "titleZh": "实时讨论：英格兰和爱尔兰共和国锁定世界杯参赛资格——女子足球周报",
+      "titleZh": "实时讨论：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
+      "heat": 86,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
-      "summaryZh": "中文翻译：Faye Carruthers与Suzy Wrack、Emma Sanders和Sophie Downey一起讨论英格兰和爱尔兰共和国的世界杯预选赛。英格兰将前往巴西！英格兰女足……",
+      "summaryZh": "中文翻译：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -89,14 +55,14 @@
       ],
       "accounts": [
         {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
         },
         {
           "name": "@marfawe",
@@ -108,12 +74,12 @@
     {
       "platform": "x",
       "title": "实时讨论：Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-      "titleZh": "实时讨论：2034年沙特世界杯将成为气候世界杯，气温已然升高 | 巴尼·罗内（Barney Ronay）",
+      "titleZh": "实时讨论：Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 72,
+      "heat": 74,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
-      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠、晦涩……",
+      "summaryZh": "中文翻译：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -142,12 +108,12 @@
     {
       "platform": "x",
       "title": "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
-      "titleZh": "实时讨论：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀：足球周刊特别版——播客",
+      "titleZh": "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 68,
+      "heat": 70,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
-      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
+      "summaryZh": "中文翻译：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -157,48 +123,14 @@
       ],
       "accounts": [
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Arsenal look to snap winless streak; Rome derby and WSL updates – matchday live",
-      "titleZh": "视觉热点：阿森纳有望终结不胜纪录；罗马德比和英格兰女子超级联赛最新消息——比赛日直播",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 87,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Buildup to Sunday’s football action as Manchester United visit Selhurst Park and Hibs face Rangers in the Scottish League Cup final ⚽ Tables | Top scorers | Follow us on Instagram Time to ha...",
-      "summaryZh": "中文翻译：周日足球赛事预告：曼联将客场挑战水晶宫，而希伯尼安将在苏格兰联赛杯决赛中对阵流浪者队⚽ 积分榜 | 最佳射手 | 在Instagram上关注我们是时候……",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/football/live/2026/dec/13/premier-league-wsl-scottish-league-cup-final-buildup-and-more-football-matchday-live"
-        }
-      ],
-      "accounts": [
-        {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
         },
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         },
         {
           "name": "@TacticsJournal",
@@ -208,65 +140,99 @@
       ]
     },
     {
-      "platform": "instagram",
-      "title": "视觉热点：Beau Greaves stuns James Wade to become second woman to win at PDC worlds",
-      "titleZh": "视觉热点：博·格里夫斯（Beau Greaves）击败詹姆斯·韦德（James Wade），成为第二位在PDC世锦赛上夺冠的女性选手",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 78,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Rising star emulates Fallon Sherrock with 3-0 victory Greaves relieved to ease ‘anxieties’ in landmark win Beau Greaves became just the second woman to win a match at the PDC World Darts Cha...",
-      "summaryZh": "中文翻译：新星以3-0的胜利效仿法伦·舍罗克格里夫斯在具有里程碑意义的胜利中“放下心头重担”博·格里夫斯成为PDC世界飞镖锦标赛上第二位赢得比赛的女性……",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "platform": "x",
+      "title": "实时讨论：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "titleZh": "实时讨论：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 85,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
+      "summaryZh": "中文翻译：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
-          "label": "Guardian Sport",
-          "url": "https://www.theguardian.com/sport/2026/dec/12/pdc-darts-world-championship-jack-drayton-cameron-menzies-james-wade-beau-graves"
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war"
         }
       ],
       "accounts": [
         {
-          "name": "@biancamillerwrites",
-          "followers": "约2万",
-          "why": "生活方式/写作者个人叙事"
-        },
-        {
-          "name": "@ciarachanelself",
-          "followers": "约6.1万",
-          "why": "生活化短内容和亲和力"
-        },
-        {
-          "name": "@carleygoodmenu",
-          "followers": "约3.2万",
-          "why": "妈妈生活方式和真实日常"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world",
-      "titleZh": "视觉热点：英国的极端正统派犹太人正试图弥合与数字世界之间日益扩大的鸿沟",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 70,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Families who limit their internet use for religious reasons are seeking help to deal with cost of living crisis and access essential services In a few square miles of one of England’s fastes...",
-      "summaryZh": "中文翻译：出于宗教原因限制互联网使用的家庭正在寻求帮助，以应对生活成本危机并获得基本服务。在英格兰发展最快的地区之一的几平方英里范围内……",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/world/2026/dec/12/britains-ultra-orthodox-jews-attempting-to-bridge-growing-gap-with-digital-world"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
         },
         {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "titleZh": "视觉热点：Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 84,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of use...",
+      "summaryZh": "中文翻译：More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of use...",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：Ødegaard doubles up as Arsenal end winless streak in style against Bournemouth",
+      "titleZh": "视觉热点：Ødegaard doubles up as Arsenal end winless streak in style against Bournemouth",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 70,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Can it really be called a crisis when it ends with a 4-1 win to take Arsenal six points clear at the top of the Premier League? Not really, although what is true is there was a moment when t...",
+      "summaryZh": "中文翻译：Can it really be called a crisis when it ends with a 4-1 win to take Arsenal six points clear at the top of the Premier League? Not really, although what is true is there was a moment when t...",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/13/arsenal-bournemouth-premier-league-match-report"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         },
         {
           "name": "@elliottvenis",
@@ -277,47 +243,81 @@
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：Arsenal v Bournemouth: Premier League – live",
-      "titleZh": "视觉热点：阿森纳对阵伯恩茅斯：英超联赛 – 直播",
+      "title": "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "titleZh": "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 80,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：⚽ Updates on the 2pm (GMT) kick-off in north London ⚽ Tables | Live scores | Top scorers | Follow us on Instagram Noni Madueke talks to Sky Sports We can’t make excuses, we’ve just gotta go ...",
-      "summaryZh": "中文翻译：⚽ 北伦敦下午2点（格林尼治标准时间）开球的最新消息 ⚽ 积分榜 | 即时比分 | 最佳射手 | 在Instagram上关注我们诺尼·马杜埃克接受天空体育采访我们不能找借口，我们只能……",
+      "heat": 82,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he...",
+      "summaryZh": "中文翻译：Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he...",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live"
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
         }
       ],
       "accounts": [
         {
-          "name": "@igoeLFC",
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        },
+        {
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：David Squires on … protests and problems for Manchester’s mega-clubs",
+      "titleZh": "视觉热点：David Squires on … protests and problems for Manchester’s mega-clubs",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 82,
+      "sentiment": "high",
+      "summary": "公开来源显示该议题正在发酵：Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in our Print Shop David’s...",
+      "summaryZh": "中文翻译：Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in our Print Shop David’s...",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/picture/2026/dec/08/david-squires-on-protests-problems-manchester-united-city-mega-clubs"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "业务运营和 AI 营销观点"
         },
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@nathanallebach",
+          "followers": "约5万",
+          "why": "社媒观点和品牌人格化"
         },
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操拆解"
         }
       ]
     },
     {
       "platform": "tiktok",
       "title": "短视频趋势：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "短视频趋势：随着郊区俱乐部的蓬勃发展，澳A联正陷入困境。澳大利亚足球能承受得起忽视自身潜力的后果吗？| Joey Lynch",
+      "titleZh": "短视频趋势：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
       "heat": 75,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
+      "summaryZh": "中文翻译：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -345,47 +345,13 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video",
-      "titleZh": "短视频趋势：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀 | 每周足球——视频",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 80,
-      "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
-      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/video/2026/dec/10/arsenal-left-in-a-daze-by-madrid-and-portos-late-double-in-liverpool-football-weekly-video"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
       "title": "短视频趋势：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
-      "titleZh": "短视频趋势：英格兰和爱尔兰共和国锁定世界杯参赛资格——女子足球周报",
+      "titleZh": "短视频趋势：England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 86,
+      "heat": 88,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
-      "summaryZh": "中文翻译：Faye Carruthers与Suzy Wrack、Emma Sanders和Sophie Downey一起讨论英格兰和爱尔兰共和国的世界杯预选赛。英格兰将前往巴西！英格兰女足……",
+      "summaryZh": "中文翻译：Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lioness...",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -395,31 +361,31 @@
       ],
       "accounts": [
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@igoeLFC",
           "followers": "<10万需复核",
           "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
     {
       "platform": "tiktok",
       "title": "短视频趋势：Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-      "titleZh": "短视频趋势：2034年沙特世界杯将成为气候世界杯，气温已然升高 | 巴尼·罗内（Barney Ronay）",
+      "titleZh": "短视频趋势：Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 80,
+      "heat": 82,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
-      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠、晦涩……",
+      "summaryZh": "中文翻译：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -448,12 +414,12 @@
     {
       "platform": "tiktok",
       "title": "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
-      "titleZh": "短视频趋势：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀：足球周刊特别版——播客",
+      "titleZh": "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 84,
+      "heat": 86,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
-      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
+      "summaryZh": "中文翻译：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -463,31 +429,65 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         },
         {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "titleZh": "短视频趋势：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 68,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
+      "summaryZh": "中文翻译：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         }
       ]
     },
     {
       "platform": "facebook",
       "title": "社区话题：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "社区话题：随着郊区俱乐部的蓬勃发展，澳A联正陷入困境。澳大利亚足球能承受得起忽视自身潜力的后果吗？| Joey Lynch",
+      "titleZh": "社区话题：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 86,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
+      "summaryZh": "中文翻译：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -516,12 +516,12 @@
     {
       "platform": "facebook",
       "title": "社区话题：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
-      "titleZh": "社区话题：“欢乐之地沦为战场”：大马士革的阿巴辛体育场能否重建？",
+      "titleZh": "社区话题：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 77,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
-      "summaryZh": "中文翻译：巴沙尔·阿萨德政权垮台两年后，包括前裁判贾马尔·沙里夫在内的当地人正努力让体育运动重返叙利亚人民的生活。这里是裁判贾马尔……",
+      "summaryZh": "中文翻译：Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jama...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -550,12 +550,12 @@
     {
       "platform": "facebook",
       "title": "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
-      "titleZh": "社区话题：撇开卡通不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "titleZh": "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 81,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
-      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的事物。曾经有一个梦想，那就是阿森……",
+      "summaryZh": "中文翻译：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -583,46 +583,41 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：Football Daily | The kind of upwardly mobile humiliation most Mackems can get behind",
-      "titleZh": "社区话题：足球日报 | 大多数桑德兰球迷都能接受的向上爬升的屈辱",
+      "title": "社区话题：Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "titleZh": "社区话题：Instagram, Facebook and WhatsApp access problems fixed, says Meta",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 68,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! Few grudges are as commendably petty as those harboured by rival football fans, even if they come at a significant financial and emotional...",
-      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！很少有怨恨像敌对足球迷所怀抱的那样令人钦佩地琐碎，即使它们带来了巨大的经济和情感……",
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of use...",
+      "summaryZh": "中文翻译：More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of use...",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/11/football-daily-email-sunderland-milan"
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
         }
       ],
       "accounts": [
         {
-          "name": "@igoeLFC",
+          "name": "@exploraX_",
           "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "why": "AI 自动化和增长观点"
         },
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
         },
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
         }
       ]
     }
   ],
   "audienceMap": {
     "实时讨论：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -642,32 +637,32 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "视觉热点：Arsenal look to snap winless streak; Rome derby and WSL updates – matchday live": {
+    "实时讨论：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "视觉热点：Instagram, Facebook and WhatsApp access problems fixed, says Meta": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Beau Greaves stuns James Wade to become second woman to win at PDC worlds": {
+    "视觉热点：Ødegaard doubles up as Arsenal end winless streak in style against Bournemouth": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Britain’s ultra-Orthodox Jews attempting to bridge growing gap with digital world": {
+    "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Arsenal v Bournemouth: Premier League – live": {
+    "视觉热点：David Squires on … protests and problems for Manchester’s mega-clubs": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
     "短视频趋势：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
-    "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool | Football Weekly – video": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -687,6 +682,11 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
+    "短视频趋势：‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
     "社区话题：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
@@ -702,7 +702,7 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：Football Daily | The kind of upwardly mobile humiliation most Mackems can get behind": {
+    "社区话题：Instagram, Facebook and WhatsApp access problems fixed, says Meta": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
