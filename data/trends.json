@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:25:34.179931+00:00",
-  "generatedAtBeijing": "2026-12-16 20:25",
+  "generatedAt": "2026-12-17T07:19:03.523340+00:00",
+  "generatedAtBeijing": "2026-12-17 15:19",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
@@ -40,12 +40,12 @@
     {
       "platform": "x",
       "title": "实时讨论：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "实时讨论：郊区俱乐部蓬勃发展，澳超联赛却举步维艰。澳大利亚足球能承受得起忽视自身潜力的后果吗？| Joey Lynch",
+      "titleZh": "实时讨论：随着郊区俱乐部的蓬勃发展，澳A联正陷入困境。澳大利亚足球能承受得起忽视自身潜力的代价吗？| Joey Lynch",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 74,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本是未入选顶级联赛的俱乐部典范，它们发展出了澳超联赛所需要的社区氛围。周五晚上，20933人涌入AAMI P……",
+      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -79,7 +79,7 @@
       "heat": 74,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
-      "summaryZh": "中文翻译：14个新场馆中的第一个已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠和晦涩……",
+      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠、晦涩……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -113,7 +113,7 @@
       "heat": 70,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
-      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英格兰球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -141,18 +141,52 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
-      "titleZh": "实时讨论：抛开卡通人物的辩护不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "title": "实时讨论：Some football clubs have looked to profit from associated charities, report claims",
+      "titleZh": "实时讨论：有报道称，一些足球俱乐部试图从关联慈善机构中牟利",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 76,
+      "heat": 83,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
-      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的存在。曾经有一个梦想，那就是阿森……",
+      "summary": "公开来源显示该议题正在发酵：Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report ha...",
+      "summaryZh": "中文翻译：对慈善机构收费和透明度的担忧呼吁独立监管机构介入有报道称，一些俱乐部一直在试图从其关联的慈善机构中牟利……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham"
+          "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
+      "title": "视觉热点：Some football clubs have looked to profit from associated charities, report claims",
+      "titleZh": "视觉热点：有报道称，一些足球俱乐部试图从关联慈善机构中牟利",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 82,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report ha...",
+      "summaryZh": "中文翻译：对慈善机构收费和透明度的担忧呼吁独立监管机构介入有报道称，一些俱乐部一直在试图从其关联的慈善机构中牟利……",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
         }
       ],
       "accounts": [
@@ -162,26 +196,26 @@
           "why": "Fantasy football 数据和差异化选题"
         },
         {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-      "titleZh": "视觉热点：“又一个不识音调的决定”：Temper Trap乐队表示，阿尔巴尼斯未经许可使用他们的热门歌曲来宣传人工智能议程",
+      "titleZh": "视觉热点：“又一个不识音律的决定”：Temper Trap乐队称阿尔巴尼斯未经许可使用热门歌曲来宣传人工智能议程",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 82,
+      "heat": 80,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take G...",
-      "summaryZh": "中文翻译：在一则已被删除的视频中，澳大利亚总理使用了《Sweet Disposition》的翻唱版，而这首歌的原版是反人工智能运动“No AI’s to Take G...”的主题曲。",
+      "summaryZh": "中文翻译：在一则已被删除的视频中，澳大利亚总理使用了《Sweet Disposition》的翻唱版本，而这首歌的原版是反人工智能运动“No AI’s to Take G…”的主题曲。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -191,121 +225,87 @@
       ],
       "accounts": [
         {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@lifeof_scoop",
+          "name": "@Bennettxai",
           "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
+          "why": "AI 自动化实操内容"
         },
         {
           "name": "@marcinteodoru",
           "followers": "约4.1万",
           "why": "AI 视觉内容和教程表达"
+        },
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
         }
       ]
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
-      "titleZh": "视觉热点：经过改版的女子球员杯即将进入淘汰赛阶段——这些改动奏效了吗？",
+      "title": "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "titleZh": "视觉热点：人工智能让徒步旅行者频频受困于荒野：“请与真人通话”",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 78,
+      "heat": 82,
       "sentiment": "mid",
-      "summary": "公开来源显示该议题正在发酵：The last round of the league phase is being played on Wednesday after changes to the format with no teams playing in Europe involved and a Swiss-style table On Wednesday evening the inaugura...",
-      "summaryZh": "中文翻译：联赛阶段的最后一轮比赛将于周三进行，赛制经过调整，没有欧洲球队参赛，采用瑞士积分制。周三晚上，揭幕……",
+      "summary": "公开来源显示该议题正在发酵：Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he...",
+      "summaryZh": "中文翻译：世界各地的搜救人员正在应对人们计划使用聊天机器人却陷入困境的事件。今年7月，一名徒步旅行者在……后被应急救援人员从卡森峰救出。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked"
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers"
         }
       ],
       "accounts": [
         {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@elliottvenis",
+          "name": "@ImKushanK",
           "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
         }
       ]
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-      "titleZh": "视觉热点：联合国在新报告中阐述了人工智能对儿童造成伤害的潜在风险",
+      "title": "视觉热点：Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+      "titleZh": "视觉热点：被英伟达切断供应，中国人工智能公司担心沦为“炮灰”",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 77,
+      "heat": 83,
       "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：The report is intended to guide the development of A.I. safety regulations for children.",
-      "summaryZh": "中文翻译：该报告旨在指导制定针对儿童的人工智能安全法规。",
+      "summary": "公开来源显示该议题正在发酵：With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
+      "summaryZh": "中文翻译：由于国内芯片设计和制造能力不足，中国商界人士对美国新出台的芯片出口限制感到忧心忡忡。",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
           "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html"
+          "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html"
         }
       ],
       "accounts": [
         {
-          "name": "@carleygoodmenu",
-          "followers": "约3.2万",
-          "why": "妈妈日常和家庭消费内容"
-        },
-        {
-          "name": "@ciarachanelself",
-          "followers": "约6.1万",
-          "why": "亲子/生活化短视频表达"
-        },
-        {
-          "name": "@baby.toddler.teacher",
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "儿童发展和育儿教学"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Sign up to the Sport in Focus newsletter: the sporting week in photos",
-      "titleZh": "视觉热点：订阅“体育聚焦”通讯：以图片形式回顾体育周的精彩瞬间",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 73,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Our editors’ favourite sporting images from the past week, from the spectacular to the powerful, and with a little bit of fun thrown in Continue reading...",
-      "summaryZh": "中文翻译：这是我们编辑精选的过去一周最喜爱的体育图片，既有壮观的场面，也有力量的展现，还夹杂着一丝乐趣。继续阅读……",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@carleygoodmenu",
-          "followers": "约3.2万",
-          "why": "妈妈生活方式和真实日常"
+          "why": "本地 newsletter 增长"
         },
         {
-          "name": "@biancamillerwrites",
-          "followers": "约2万",
-          "why": "生活方式/写作者个人叙事"
+          "name": "@patrickcolpron",
+          "followers": "约4万",
+          "why": "本地商家社媒增长"
         },
         {
-          "name": "@ciarachanelself",
-          "followers": "约6.1万",
-          "why": "生活化短内容和亲和力"
+          "name": "@nathanallebach",
+          "followers": "约5万",
+          "why": "品牌社媒人格化"
         }
       ]
     },
@@ -346,12 +346,12 @@
     {
       "platform": "tiktok",
       "title": "短视频趋势：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "短视频趋势：郊区俱乐部蓬勃发展，澳超联赛却举步维艰。澳大利亚足球能承受得起忽视自身潜力的后果吗？| Joey Lynch",
+      "titleZh": "短视频趋势：随着郊区俱乐部的蓬勃发展，澳A联正陷入困境。澳大利亚足球能承受得起忽视自身潜力的代价吗？| Joey Lynch",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
       "heat": 73,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本是未入选顶级联赛的俱乐部典范，它们发展出了澳超联赛所需要的社区氛围。周五晚上，20933人涌入AAMI P……",
+      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -385,7 +385,7 @@
       "heat": 82,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
-      "summaryZh": "中文翻译：14个新场馆中的第一个已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠和晦涩……",
+      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠、晦涩……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -419,7 +419,7 @@
       "heat": 86,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
-      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英格兰球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英超球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -447,30 +447,30 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
-      "titleZh": "短视频趋势：抛开卡通人物的辩护不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "title": "短视频趋势：Some football clubs have looked to profit from associated charities, report claims",
+      "titleZh": "短视频趋势：有报道称，一些足球俱乐部试图从关联慈善机构中牟利",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 70,
+      "heat": 77,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
-      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的存在。曾经有一个梦想，那就是阿森……",
+      "summary": "公开来源显示该议题正在发酵：Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report ha...",
+      "summaryZh": "中文翻译：对慈善机构收费和透明度的担忧呼吁独立监管机构介入有报道称，一些俱乐部一直在试图从其关联的慈善机构中牟利……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham"
+          "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
         }
       ],
       "accounts": [
         {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         },
         {
           "name": "@marfawe",
@@ -516,12 +516,12 @@
     {
       "platform": "facebook",
       "title": "社区话题：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "社区话题：郊区俱乐部蓬勃发展，澳超联赛却举步维艰。澳大利亚足球能承受得起忽视自身潜力的后果吗？| Joey Lynch",
+      "titleZh": "社区话题：随着郊区俱乐部的蓬勃发展，澳A联正陷入困境。澳大利亚足球能承受得起忽视自身潜力的代价吗？| Joey Lynch",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
       "heat": 84,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本是未入选顶级联赛的俱乐部典范，它们发展出了澳超联赛所需要的社区氛围。周五晚上，20933人涌入AAMI P……",
+      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -549,13 +549,47 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
-      "titleZh": "社区话题：抛开卡通人物的辩护不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "title": "社区话题：Some football clubs have looked to profit from associated charities, report claims",
+      "titleZh": "社区话题：有报道称，一些足球俱乐部试图从关联慈善机构中牟利",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 81,
+      "heat": 74,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report ha...",
+      "summaryZh": "中文翻译：对慈善机构收费和透明度的担忧呼吁独立监管机构介入有报道称，一些俱乐部一直在试图从其关联的慈善机构中牟利……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+      "titleZh": "社区话题：抛开卡通辩护不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 79,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
-      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的存在。曾经有一个梦想，那就是阿森……",
+      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，防守稳固性突然消失展开。但球队是复杂的存在。曾经有一个梦想，那就是阿森……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -565,9 +599,9 @@
       ],
       "accounts": [
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
         },
         {
           "name": "@marfawe",
@@ -575,43 +609,9 @@
           "why": "世界杯图文梗和球迷口吻"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-      "titleZh": "社区话题：“又一个不识音调的决定”：Temper Trap乐队表示，阿尔巴尼斯未经许可使用他们的热门歌曲来宣传人工智能议程",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 83,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take G...",
-      "summaryZh": "中文翻译：在一则已被删除的视频中，澳大利亚总理使用了《Sweet Disposition》的翻唱版，而这首歌的原版是反人工智能运动“No AI’s to Take G...”的主题曲。",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@ImKushanK",
-          "followers": "约5万",
-          "why": "AI 自动化教学和工具演示"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         }
       ]
     }
@@ -637,27 +637,27 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+    "实时讨论：Some football clubs have looked to profit from associated charities, report claims": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "视觉热点：Some football clubs have looked to profit from associated charities, report claims": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
     "视觉热点：‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?": {
+    "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：U.N. Outlines A.I.’s Potential for Child Harm in New Report": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "视觉热点：Sign up to the Sport in Focus newsletter: the sporting week in photos": {
+    "视觉热点：Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -682,7 +682,7 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+    "短视频趋势：Some football clubs have looked to profit from associated charities, report claims": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -697,12 +697,12 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+    "社区话题：Some football clubs have looked to profit from associated charities, report claims": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda": {
+    "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
