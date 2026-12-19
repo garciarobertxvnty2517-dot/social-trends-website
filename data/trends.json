@@ -1,119 +1,17 @@
 {
-  "generatedAt": "2026-12-18T06:36:53.797500+00:00",
-  "generatedAtBeijing": "2026-12-18 14:36",
+  "generatedAt": "2026-12-19T06:13:49.121552+00:00",
+  "generatedAtBeijing": "2026-12-19 14:13",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
-    {
-      "platform": "x",
-      "title": "实时讨论：Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
-      "titleZh": "实时讨论：足球日报 | 别急着翻到最后一页！国际足联洲际杯决赛即将上演！",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 82,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesd...",
-      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！这是一项备受瞩目、声望极高的赛事，以至于大多数英格兰足球迷都不知道决赛将在周三举行……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/15/fifa-intercontinental-cup-final-football-daily-newsletter"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "实时讨论：郊区俱乐部蓬勃发展，澳超联赛却举步维艰。澳大利亚足球能承受得起忽视自身潜力的代价吗？| Joey Lynch",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 74,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Willie Johnston obituary",
-      "titleZh": "实时讨论：威利·约翰斯顿讣告",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 World Cup for failing a drugs test Willie Johnston had a fine career as a footballer with Rangers, West Bromwich...",
-      "summaryZh": "中文翻译：速度与技巧兼备的球员，曾效力于流浪者队和西布朗维奇队，因未通过1978年世界杯的药检而被遣送回国。威利·约翰斯顿在流浪者队和西布朗维奇队度过了出色的足球生涯……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        }
-      ]
-    },
     {
       "platform": "x",
       "title": "实时讨论：The Football Daily Christmas Awards 2026",
       "titleZh": "实时讨论：2026年《足球日报》圣诞奖",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 73,
+      "heat": 79,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为您的挚爱送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎来到第五届《足球日报》圣诞奖。这是在……的部分。",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎参加第五届《足球日报》圣诞奖评选。这是在……的部分。",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -123,19 +21,19 @@
       ],
       "accounts": [
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@igoeLFC",
           "followers": "<10万需复核",
           "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
@@ -144,10 +42,10 @@
       "title": "实时讨论：Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
       "titleZh": "实时讨论：2034年沙特世界杯将成为气候世界杯，气温已然升高 | 巴尼·罗内（Barney Ronay）",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 70,
+      "heat": 76,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
-      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠、晦涩……",
+      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠和晦涩……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -157,31 +55,133 @@
       ],
       "accounts": [
         {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
+      "titleZh": "实时讨论：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀：足球周刊特别版——播客",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 72,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英格兰球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/10/arsenal-real-madrid-liverpool-porto-football-weekly-extra-podcast"
+        }
+      ],
+      "accounts": [
+        {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
         },
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+      "titleZh": "实时讨论：伯纳姆10年计划中的“重拾童年”措施包括智能手机指导和免费巴士",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 69,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus trave...",
+      "summaryZh": "中文翻译：计划中还包括为16至18岁青少年提供强制性性教育，以及努力解决针对妇女和女童的暴力问题。此外，还可能禁止小学生使用智能手机，并提供免费巴士出行……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@Bennettxai",
+          "followers": "<10万需复核",
+          "why": "AI 自动化实操内容"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+      "titleZh": "实时讨论：撇开卡通不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 76,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
+      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的事物。曾经有一个梦想，那就是阿森……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
-      "titleZh": "视觉热点：人工智能让徒步旅行者频频滞留荒野：“请与真人通话”",
+      "titleZh": "视觉热点：人工智能让徒步旅行者频频受困于荒野：“请与真人通话”",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 86,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he...",
-      "summaryZh": "中文翻译：世界各地的搜救人员正在应对人们计划使用聊天机器人却陷入困境的事件。今年7月，一名徒步旅行者在……后被应急救援人员从卡森峰救出。",
+      "summaryZh": "中文翻译：世界各地的搜救人员正在应对人们计划使用聊天机器人却陷入困境的事件。今年7月，一名徒步旅行者在卡森峰（Carson Peak）迷路后，应急救援人员将其救出……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -209,13 +209,47 @@
     },
     {
       "platform": "instagram",
+      "title": "视觉热点：Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry",
+      "titleZh": "视觉热点：尼克·库欣可能不会让人心潮澎湃，但他是阿森纳的一个稳妥选择 | 汤姆·加里",
+      "topic": "视觉化热点、Reels、轮播、生活方式",
+      "heat": 76,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware From the moment it became clear Arsenal were searching for a head coach, Nick C...",
+      "summaryZh": "中文翻译：新任主教练不会带来方向或风格的巨大转变，但WSL荣誉榜上满是奖杯。从阿森纳开始寻找主教练的那一刻起，尼克·C……",
+      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        }
+      ]
+    },
+    {
+      "platform": "instagram",
       "title": "视觉热点：Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan",
       "titleZh": "视觉热点：温布尔登冠军马克塔·万卓索娃被禁止以观众身份参加澳网比赛",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 83,
+      "heat": 81,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Vondrousova is banned from tennis until 2030 for refusing a doping test Her partner, Andrew Paulson, will compete in the Aus Open doubles Former Wimbledon champion Marketa Vondrousova has sl...",
-      "summaryZh": "中文翻译：翁德拉索娃因拒绝接受兴奋剂检测而被禁赛至2030年。她的搭档安德鲁·保尔森（Andrew Paulson）将参加澳网双打比赛。前温布尔登冠军翁德拉索娃（Marketa Vondrousova）……",
+      "summary": "公开来源显示该议题正在发酵：Czech is banned from tennis for refusing a doping test Her partner, Andrew Paulson, will compete in doubles Former Wimbledon champion Marketa Vondrousova has slammed the tennis doping watchd...",
+      "summaryZh": "中文翻译：捷克选手因拒绝接受兴奋剂检测而被禁赛。她的搭档安德鲁·保尔森（Andrew Paulson）将参加双打比赛。前温布尔登冠军玛尔凯塔·万卓索娃（Marketa Vondrousova）抨击了网球兴奋剂监管机构……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -225,146 +259,39 @@
       ],
       "accounts": [
         {
-          "name": "@feastlondon",
-          "followers": "约4万",
-          "why": "伦敦美食探店和评分结构"
+          "name": "@foodwmel",
+          "followers": "约8.1千",
+          "why": "Manchester/London 小体量咖啡美食号"
         },
         {
-          "name": "@appetitefoodie",
-          "followers": "约5万+",
-          "why": "伦敦本地美食内容"
-        },
-        {
-          "name": "@bayarea_fooddreamz",
-          "followers": "约9.6万",
-          "why": "本地美食探店和高互动标题"
-        }
-      ]
-    },
-    {
-      "platform": "instagram",
-      "title": "视觉热点：Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
-      "titleZh": "视觉热点：随着人们呼吁采取更严厉的管制措施，卢特尼克对英伟达采取了较为温和的立场。",
-      "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 77,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
-      "summaryZh": "中文翻译：随着人们呼吁采取更严厉的管制措施，卢特尼克对英伟达采取了较为温和的立场。",
-      "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
-      "sources": [
-        {
-          "label": "NYTimes Technology",
-          "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 视角"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操拆解"
+          "name": "@thechowdown",
+          "followers": "约4.1万",
+          "why": "地区美食博客和菜品特写"
         },
         {
           "name": "@patrickcolpron",
           "followers": "约4万",
-          "why": "本地商业和餐饮社媒视角"
+          "why": "餐厅营销和探店视角"
         }
       ]
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "titleZh": "视觉热点：莱比锡RB准备阻止阿森纳在1月份签下安东尼奥·努萨",
+      "title": "视觉热点：The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?",
+      "titleZh": "视觉热点：经过改革的女子球员杯即将进入淘汰赛阶段——这些变化奏效了吗？",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 82,
-      "sentiment": "high",
-      "summary": "公开来源显示该议题正在发酵：Mikel Arteta would like to add another attacker Leipzig ‘will keep Antonio beyond winter window’ Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, w...",
-      "summaryZh": "中文翻译：米克尔·阿尔特塔希望再引进一名进攻球员。莱比锡“将在冬季转会窗口后留住安东尼奥”。阿森纳在追求莱比锡边锋安东尼奥·努萨的过程中面临重大障碍……",
+      "heat": 74,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：The last round of the league phase is being played on Wednesday after changes to the format with no teams playing in Europe involved and a Swiss-style table On Wednesday evening the inaugura...",
+      "summaryZh": "中文翻译：联赛阶段的最后一轮比赛将于周三进行，此前赛制进行了调整，没有欧洲球队参赛，并采用瑞士制积分榜。周三晚上，揭幕……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa"
+          "url": "https://www.theguardian.com/football/2026/dec/15/womens-players-cup-knockout-stage-have-the-changes-worked"
         }
       ],
       "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "业务运营和 AI 营销观点"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操拆解"
-        },
-        {
-          "name": "@nathanallebach",
-          "followers": "约5万",
-          "why": "社媒观点和品牌人格化"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
-      "titleZh": "短视频趋势：足球日报 | 别急着翻到最后一页！国际足联洲际杯决赛即将上演！",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 85,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesd...",
-      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！这是一项备受瞩目、声望极高的赛事，以至于大多数英格兰足球迷都不知道决赛将在周三举行……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/15/fifa-intercontinental-cup-final-football-daily-newsletter"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "短视频趋势：郊区俱乐部蓬勃发展，澳超联赛却举步维艰。澳大利亚足球能承受得起忽视自身潜力的代价吗？| Joey Lynch",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 73,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
         {
           "name": "@elliottvenis",
           "followers": "约5万",
@@ -374,40 +301,11 @@
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Willie Johnston obituary",
-      "titleZh": "短视频趋势：威利·约翰斯顿讣告",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 83,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 World Cup for failing a drugs test Willie Johnston had a fine career as a footballer with Rangers, West Bromwich...",
-      "summaryZh": "中文翻译：速度与技巧兼备的球员，曾效力于流浪者队和西布朗维奇队，因未通过1978年世界杯的药检而被遣送回国。威利·约翰斯顿在流浪者队和西布朗维奇队度过了出色的足球生涯……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@goalflexo",
+          "name": "@marfawe",
           "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "why": "世界杯图文梗和球迷口吻"
         }
       ]
     },
@@ -416,10 +314,10 @@
       "title": "短视频趋势：The Football Daily Christmas Awards 2026",
       "titleZh": "短视频趋势：2026年《足球日报》圣诞奖",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 81,
+      "heat": 87,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为您的挚爱送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎来到第五届《足球日报》圣诞奖。这是在……的部分。",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎参加第五届《足球日报》圣诞奖评选。这是在……的部分。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -429,19 +327,19 @@
       ],
       "accounts": [
         {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
         }
       ]
     },
@@ -450,10 +348,10 @@
       "title": "短视频趋势：Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
       "titleZh": "短视频趋势：2034年沙特世界杯将成为气候世界杯，气温已然升高 | 巴尼·罗内（Barney Ronay）",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 78,
+      "heat": 84,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure w...",
-      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠、晦涩……",
+      "summaryZh": "中文翻译：14座新场馆中的第一座已于本周竣工——具有讽刺意味的是，它被命名为“阿美体育场”。您是否注意到，语言变得越来越冷漠和晦涩……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -463,14 +361,48 @@
       ],
       "accounts": [
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@Alwys_ChsngFPL",
           "followers": "<10万，FPL 小号",
           "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
+      "titleZh": "短视频趋势：阿森纳被马德里队打懵，波尔图队在利物浦上演绝杀：足球周刊特别版——播客",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 88,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Barry Glendenning , Philippe Auclair and Mark Langdon as a poor Champions League week for English sides continues with losses at home for both Arsenal and Liverpool ...",
+      "summaryZh": "中文翻译：阿森纳和利物浦均在主场失利，英格兰球队在欧冠赛场上又度过了一个糟糕的周中。Max Rushden与Barry Glendenning、Philippe Auclair和Mark Langdon一起讨论……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/10/arsenal-real-madrid-liverpool-porto-football-weekly-extra-podcast"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@igoeLFC",
@@ -480,19 +412,87 @@
       ]
     },
     {
-      "platform": "facebook",
-      "title": "社区话题：Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!",
-      "titleZh": "社区话题：足球日报 | 别急着翻到最后一页！国际足联洲际杯决赛即将上演！",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 89,
+      "platform": "tiktok",
+      "title": "短视频趋势：Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+      "titleZh": "短视频趋势：伯纳姆10年计划中的“重拾童年”措施包括智能手机指导和免费巴士",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 68,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Sign up now! Sign up now! Sign up now? Sign up now! A competition so high-profile and prestigious that the majority of English football fans aren’t aware its final is being played on Wednesd...",
-      "summaryZh": "中文翻译：立即注册！立即注册！现在注册？现在注册！这是一项备受瞩目、声望极高的赛事，以至于大多数英格兰足球迷都不知道决赛将在周三举行……",
+      "summary": "公开来源显示该议题正在发酵：Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus trave...",
+      "summaryZh": "中文翻译：计划中还包括为16至18岁青少年提供强制性性教育，以及努力解决针对妇女和女童的暴力问题。此外，还可能禁止小学生使用智能手机，并提供免费巴士出行……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        },
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+      "titleZh": "短视频趋势：撇开卡通不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 70,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
+      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的事物。曾经有一个梦想，那就是阿森……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：The Football Daily Christmas Awards 2026",
+      "titleZh": "社区话题：2026年《足球日报》圣诞奖",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 86,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎参加第五届《足球日报》圣诞奖评选。这是在……的部分。",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/15/fifa-intercontinental-cup-final-football-daily-newsletter"
+          "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
         }
       ],
       "accounts": [
@@ -515,52 +515,52 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch",
-      "titleZh": "社区话题：郊区俱乐部蓬勃发展，澳超联赛却举步维艰。澳大利亚足球能承受得起忽视自身潜力的代价吗？| Joey Lynch",
+      "title": "社区话题：Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan",
+      "titleZh": "社区话题：伯纳姆10年计划中的“重拾童年”措施包括智能手机指导和免费巴士",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 84,
+      "heat": 83,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Excluded from the top flight, Preston and South Melbourne are examples of clubs who have developed the kind of community the A-League needs On Friday night, 20,933 people descended on AAMI P...",
-      "summaryZh": "中文翻译：普雷斯顿和南墨尔本被排除在顶级联赛之外，但它们是A联赛所需要的社区型俱乐部的典范。周五晚上，20933人涌入AAMI P……",
+      "summary": "公开来源显示该议题正在发酵：Mandatory sex education for 16- to 18-year-olds and drive to tackle violence against women and girls also in plan A potential ban on smartphones for primary schoolchildren and free bus trave...",
+      "summaryZh": "中文翻译：计划中还包括为16至18岁青少年提供强制性性教育，以及努力解决针对妇女和女童的暴力问题。此外，还可能禁止小学生使用智能手机，并提供免费巴士出行……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/blog/2026/dec/14/the-a-league-struggles-as-suburban-clubs-thrive-can-australian-football-afford-to-ignore-its-own-potential"
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood"
         }
       ],
       "accounts": [
         {
-          "name": "@igoeLFC",
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@Bennettxai",
           "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "why": "AI 自动化实操内容"
         },
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
         }
       ]
     },
     {
       "platform": "facebook",
-      "title": "社区话题：Willie Johnston obituary",
-      "titleZh": "社区话题：威利·约翰斯顿讣告",
+      "title": "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+      "titleZh": "社区话题：撇开卡通不谈，阿尔特塔的真正头疼之处在于进攻，他需要止痛药 | 巴尼·罗内",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 84,
+      "heat": 81,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 World Cup for failing a drugs test Willie Johnston had a fine career as a footballer with Rangers, West Bromwich...",
-      "summaryZh": "中文翻译：速度与技巧兼备的球员，曾效力于流浪者队和西布朗维奇队，因未通过1978年世界杯的药检而被遣送回国。威利·约翰斯顿在流浪者队和西布朗维奇队度过了出色的足球生涯……",
+      "summary": "公开来源显示该议题正在发酵：Talk will be about the abrupt disappearance of Arsenal’s defensive solidity after their 4-2 home defeat by Real Madrid. But teams are complex things There was once a dream that was the Arsen...",
+      "summaryZh": "中文翻译：话题将围绕着阿森纳在主场以 4-2 输给皇家马德里后，其防守稳固性突然消失展开。但球队是复杂的事物。曾经有一个梦想，那就是阿森……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary"
+          "url": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham"
         }
       ],
       "accounts": [
@@ -583,55 +583,40 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：The Football Daily Christmas Awards 2026",
-      "titleZh": "社区话题：2026年《足球日报》圣诞奖",
+      "title": "社区话题：Grand Theft Auto for the girls: why women are flocking to GTA VI",
+      "titleZh": "社区话题：《侠盗猎车手》吸引女性玩家：为什么女性玩家纷纷涌向《GTA VI》",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 80,
+      "heat": 69,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为您的挚爱送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎来到第五届《足球日报》圣诞奖。这是在……的部分。",
+      "summary": "公开来源显示该议题正在发酵：Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are women Jenny Stone’s home is a Grand...",
+      "summaryZh": "中文翻译：《侠盗猎车手6》为该系列带来了大量新玩家——很大程度上要归功于该系列首位女性主角露西亚，其中许多玩家是女性。珍妮·斯通的家是《侠盗猎车手》……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
+          "label": "Guardian Technology",
+          "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi"
         }
       ],
       "accounts": [
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@igoeLFC",
+          "name": "@lifeof_scoop",
           "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         }
       ]
     }
   ],
   "audienceMap": {
-    "实时讨论：Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：Willie Johnston obituary": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
     "实时讨论：The Football Daily Christmas Awards 2026": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
@@ -642,7 +627,27 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
+    "实时讨论：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "实时讨论：Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "实时讨论：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
     "视觉热点：AI keeps stranding hikers in the wilderness: ‘Talk to a human’": {
+      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
+      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
+      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
+    },
+    "视觉热点：Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -652,30 +657,10 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Lutnick took a softer line on Nvidia as calls for tougher controls grew.": {
+    "视觉热点：The revamped Women’s Players’ Cup is about to enter the knockout stage – have the changes worked?": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "视觉热点：RB Leipzig ready to block January move by Arsenal for Antonio Nusa": {
-      "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
-      "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
-      "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
-    },
-    "短视频趋势：Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
-    "短视频趋势：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
-    "短视频趋势：Willie Johnston obituary": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
     "短视频趋势：The Football Daily Christmas Awards 2026": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
@@ -687,22 +672,37 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "社区话题：Football Daily | Hold the back page! The Fifa Intercontinental Cup final is upon us!": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    "短视频趋势：Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "社区话题：The A-League struggles as suburban clubs thrive. Can Australian football afford to ignore its own potential? | Joey Lynch": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    "短视频趋势：Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "社区话题：Willie Johnston obituary": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    "短视频趋势：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
     "社区话题：The Football Daily Christmas Awards 2026": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：Smartphone guidance and free buses among steps to ‘reclaim childhood’ in Burnham 10-year plan": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：Grand Theft Auto for the girls: why women are flocking to GTA VI": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
