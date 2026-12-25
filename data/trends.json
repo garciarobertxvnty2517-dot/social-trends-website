@@ -1,17 +1,51 @@
 {
-  "generatedAt": "2026-12-24T07:27:06.283517+00:00",
-  "generatedAtBeijing": "2026-12-24 15:27",
+  "generatedAt": "2026-12-25T07:40:44.310740+00:00",
+  "generatedAtBeijing": "2026-12-25 15:40",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
       "platform": "x",
-      "title": "实时讨论：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "titleZh": "实时讨论：路易斯·鲁维亚莱斯（Luis Rubiales）因强吻詹妮弗·埃尔莫索（Jennifer Hermoso）而被判性侵犯，其上诉被驳回。",
+      "title": "实时讨论：How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+      "titleZh": "实时讨论：伤病潮如何让俄克拉荷马城雷霆队未来的NBA王朝夭折",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 75,
+      "heat": 90,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about the play in ...",
+      "summaryZh": "中文翻译：俄克拉荷马城雷霆队似乎有望在NBA称霸多年。他们接连遭遇的厄运令人警醒，提醒人们当今比赛的身体代价。附加赛最可怕的是……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Ivy_Dinma",
+          "followers": "约1.2万-5万",
+          "why": "AI 营销和业务运营内容"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@exploraX_",
+          "followers": "<10万需复核",
+          "why": "AI 自动化和增长观点"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "titleZh": "实时讨论：路易斯·鲁比亚莱斯因亲吻詹妮弗·埃尔莫索而被判性侵犯，其上诉被驳回。",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 73,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissi...",
-      "summaryZh": "中文翻译：西班牙最高法院维持2025年2月的判决“她决定是否接触的自由受到了侵犯”西班牙最高法院维持了对路易斯·鲁维亚莱斯（Luis Rubiales）的性侵犯定罪，罪名是……",
+      "summaryZh": "中文翻译：西班牙最高法院维持2025年2月的判决“她决定接触的自由受到了侵犯”西班牙最高法院维持了对路易斯·鲁维亚莱斯（Luis Rubiales）的性侵犯定罪，罪名是……",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -21,39 +55,10 @@
       ],
       "accounts": [
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
         },
-        {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：The Football Daily Christmas Awards 2026",
-      "titleZh": "实时讨论：2026年《足球日报》圣诞奖",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 77,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎参加第五届《足球日报》圣诞奖评选。这是在……的部分。",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
-        }
-      ],
-      "accounts": [
         {
           "name": "@marfawe",
           "followers": "约2万",
@@ -63,20 +68,83 @@
           "name": "@igoeLFC",
           "followers": "<10万需复核",
           "why": "垂直球迷号标题和情绪表达"
-        },
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：The 100 best male footballers 2026: what we learned from the data",
+      "titleZh": "实时讨论：2026年百大最佳男足球员：我们从数据中得出的结论",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 69,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forg...",
+      "summaryZh": "中文翻译：巴黎圣日耳曼和西班牙队遥遥领先，世界杯偶像级英雄入围——英超联赛是否开始失去主导地位？哈里·凯恩是《卫报》评选的世界最佳男足球运动员。忘记……",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data"
+        }
+      ],
+      "accounts": [
         {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "title": "实时讨论：The Football Daily Christmas Awards 2026",
+      "titleZh": "实时讨论：2026年《足球日报》圣诞奖",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 73,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止馈赠的礼物欢迎参加第五届《足球日报》圣诞奖评选。这就是……的部分。",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
         }
       ]
     },
     {
       "platform": "x",
       "title": "实时讨论：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
-      "titleZh": "实时讨论：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊 – 播客",
+      "titleZh": "实时讨论：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊——播客",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 71,
+      "heat": 68,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the c...",
       "summaryZh": "中文翻译：Nicky Bandini、Mark Langdon、Paul Watson和Sid Lowe将与Max Rushden一起带来欧洲各地的最新消息，因为冬季休赛期即将开始。请在Apple Podcasts上评分、评论、分享，并加入……",
@@ -89,99 +157,31 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-      "titleZh": "实时讨论：安杰·波斯特科格鲁在执教利雅得胜利的第一个赛季就捧得奖杯，C·罗纳尔多罚进点球",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 83,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins...",
-      "summaryZh": "中文翻译：在科威特举行的沙特超级杯决赛中，利雅得胜利队以3-1击败吉达国民队。前澳大利亚国家队和托特纳姆热刺队主教练安杰·波斯特科格鲁赢得了职业生涯的第22座奖杯。他曾著名地宣称自己总是赢球……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
+        },
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         },
         {
           "name": "@marfawe",
           "followers": "约2万",
           "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        }
-      ]
-    },
-    {
-      "platform": "x",
-      "title": "实时讨论：Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "titleZh": "实时讨论：德·劳伦蒂斯毫不留情地指责他人，那不勒斯陷入了相互指责的漩涡",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 84,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calmi...",
-      "summaryZh": "中文翻译：在又一场令人失望的意甲比赛结束后，俱乐部的电影制片人老板在社交媒体上和电视直播连线中大吐苦水。这是圣诞节前的最后一轮比赛，但意甲联赛丝毫没有平静下来的迹象……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
-        {
-          "name": "@lifeof_scoop",
-          "followers": "<10万需复核",
-          "why": "本地 newsletter 和 AI 小生意拆解"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "titleZh": "视觉热点：路易斯·鲁维亚莱斯（Luis Rubiales）因强吻詹妮弗·埃尔莫索（Jennifer Hermoso）而被判性侵犯，其上诉被驳回。",
+      "titleZh": "视觉热点：路易斯·鲁比亚莱斯因亲吻詹妮弗·埃尔莫索而被判性侵犯，其上诉被驳回。",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 81,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissi...",
-      "summaryZh": "中文翻译：西班牙最高法院维持2025年2月的判决“她决定是否接触的自由受到了侵犯”西班牙最高法院维持了对路易斯·鲁维亚莱斯（Luis Rubiales）的性侵犯定罪，罪名是……",
+      "summaryZh": "中文翻译：西班牙最高法院维持2025年2月的判决“她决定接触的自由受到了侵犯”西班牙最高法院维持了对路易斯·鲁维亚莱斯（Luis Rubiales）的性侵犯定罪，罪名是……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -210,12 +210,12 @@
     {
       "platform": "instagram",
       "title": "视觉热点：Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
-      "titleZh": "视觉热点：欢迎来到“漏洞末日”，在这里，所有在线事物（即所有事物）都可能被恶意远程控制 | Anna Spargo-Ryan",
+      "titleZh": "视觉热点：欢迎来到“漏洞末日”，在这里，所有在线事物（也就是所有事物）都可能被恶意远程控制 | Anna Spargo-Ryan",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 90,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and explo...",
-      "summaryZh": "中文翻译：想象一下，将一个国家的粮食供应挟持在手，其价值有多大。您能看出这会发展成什么样子吗？他们称之为“漏洞末日”。由人工智能驱动，旨在发现和利用……",
+      "summaryZh": "中文翻译：想象一下，将一个国家的粮食供应挟持在手，这会值多少钱。您能看出这会发展到哪一步吗？他们称之为“漏洞末日”。由人工智能驱动，旨在发现和利用……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -243,10 +243,10 @@
     },
     {
       "platform": "instagram",
-      "title": "视觉热点：Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
-      "titleZh": "视觉热点：移动球门柱 | Season 十周年：“我们的使命是与现代足球文化中男性主导、肤色单一、墨守成规的现象作斗争”",
+      "title": "视觉热点：Moving the Goalposts | Ten years of SEASON: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "titleZh": "视觉热点：改变游戏规则 | SEASON成立十周年：“我们的使命是与现代足球文化中男性主导、肤色单一、陈旧不变的现状作斗争”",
       "topic": "视觉化热点、Reels、轮播、生活方式",
-      "heat": 87,
+      "heat": 70,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine that mixed football and fashion “I ran my idea by a few people and they were like: ‘Fashion and football!?’ But...",
       "summaryZh": "中文翻译：今天的通讯采访了Felicia Pennant，她在十年前创办了一本将足球与时尚相结合的杂志。“我把自己的想法告诉了几个人，他们都觉得‘时尚和足球！？’但是……",
@@ -259,31 +259,31 @@
       ],
       "accounts": [
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@TacticsJournal",
+          "name": "@igoeLFC",
           "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "why": "垂直球迷号标题和情绪表达"
         },
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         }
       ]
     },
     {
       "platform": "instagram",
       "title": "视觉热点：Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry",
-      "titleZh": "视觉热点：尼克·库欣可能不会让人热血沸腾，但他却是阿森纳的一个稳妥人选 | 汤姆·加里",
+      "titleZh": "视觉热点：尼克·库欣可能不会让人心潮澎湃，但他是阿森纳的一个稳妥人选 | Tom Garry",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 72,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware From the moment it became clear Arsenal were searching for a head coach, Nick C...",
-      "summaryZh": "中文翻译：新任主教练不会带来方向或风格的巨大转变，但WSL荣誉榜上满是奖杯。从阿森纳开始寻找主教练的那一刻起，尼克·C……",
+      "summaryZh": "中文翻译：新任主教练不会带来方向或风格上的巨大转变，但WSL荣誉榜上满是奖杯。从阿森纳开始寻找主教练的那一刻起，尼克·C……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -311,13 +311,47 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "titleZh": "短视频趋势：路易斯·鲁维亚莱斯（Luis Rubiales）因强吻詹妮弗·埃尔莫索（Jennifer Hermoso）而被判性侵犯，其上诉被驳回。",
+      "title": "短视频趋势：How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+      "titleZh": "短视频趋势：伤病潮如何让俄克拉荷马城雷霆队未来的NBA王朝夭折",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 91,
+      "heat": 82,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about the play in ...",
+      "summaryZh": "中文翻译：俄克拉荷马城雷霆队似乎有望在NBA称霸多年。他们接连遭遇的厄运令人警醒，提醒人们当今比赛的身体代价。附加赛最可怕的是……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "titleZh": "短视频趋势：路易斯·鲁比亚莱斯因亲吻詹妮弗·埃尔莫索而被判性侵犯，其上诉被驳回。",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 89,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissi...",
-      "summaryZh": "中文翻译：西班牙最高法院维持2025年2月的判决“她决定是否接触的自由受到了侵犯”西班牙最高法院维持了对路易斯·鲁维亚莱斯（Luis Rubiales）的性侵犯定罪，罪名是……",
+      "summaryZh": "中文翻译：西班牙最高法院维持2025年2月的判决“她决定接触的自由受到了侵犯”西班牙最高法院维持了对路易斯·鲁维亚莱斯（Luis Rubiales）的性侵犯定罪，罪名是……",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -332,14 +366,48 @@
           "why": "Fantasy football 数据和差异化选题"
         },
         {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：The 100 best male footballers 2026: what we learned from the data",
+      "titleZh": "短视频趋势：2026年百大最佳男足球员：我们从数据中得出的结论",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 70,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forg...",
+      "summaryZh": "中文翻译：巴黎圣日耳曼和西班牙队遥遥领先，世界杯偶像级英雄入围——英超联赛是否开始失去主导地位？哈里·凯恩是《卫报》评选的世界最佳男足球运动员。忘记……",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         }
       ]
     },
@@ -348,10 +416,10 @@
       "title": "短视频趋势：The Football Daily Christmas Awards 2026",
       "titleZh": "短视频趋势：2026年《足球日报》圣诞奖",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 85,
+      "heat": 81,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎参加第五届《足球日报》圣诞奖评选。这是在……的部分。",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止馈赠的礼物欢迎参加第五届《足球日报》圣诞奖评选。这就是……的部分。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -366,23 +434,23 @@
           "why": "足球/体育预测类内容节奏"
         },
         {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         },
         {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
         }
       ]
     },
     {
       "platform": "tiktok",
       "title": "短视频趋势：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
-      "titleZh": "短视频趋势：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊 – 播客",
+      "titleZh": "短视频趋势：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊——播客",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 79,
+      "heat": 75,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the c...",
       "summaryZh": "中文翻译：Nicky Bandini、Mark Langdon、Paul Watson和Sid Lowe将与Max Rushden一起带来欧洲各地的最新消息，因为冬季休赛期即将开始。请在Apple Podcasts上评分、评论、分享，并加入……",
@@ -400,82 +468,48 @@
           "why": "Fantasy football 数据和差异化选题"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
-      "title": "短视频趋势：Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
-      "titleZh": "短视频趋势：安杰·波斯特科格鲁在执教利雅得胜利的第一个赛季就捧得奖杯，C·罗纳尔多罚进点球",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 75,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins...",
-      "summaryZh": "中文翻译：在科威特举行的沙特超级杯决赛中，利雅得胜利队以3-1击败吉达国民队。前澳大利亚国家队和托特纳姆热刺队主教练安杰·波斯特科格鲁赢得了职业生涯的第22座奖杯。他曾著名地宣称自己总是赢球……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
         },
         {
           "name": "@igoeLFC",
           "followers": "<10万需复核",
           "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
         }
       ]
     },
     {
-      "platform": "tiktok",
-      "title": "短视频趋势：Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "titleZh": "短视频趋势：德·劳伦蒂斯毫不留情地指责他人，那不勒斯陷入了相互指责的漩涡",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 69,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calmi...",
-      "summaryZh": "中文翻译：在又一场令人失望的意甲比赛结束后，俱乐部的电影制片人老板在社交媒体上和电视直播连线中大吐苦水。这是圣诞节前的最后一轮比赛，但意甲联赛丝毫没有平静下来的迹象……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "platform": "facebook",
+      "title": "社区话题：How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty",
+      "titleZh": "社区话题：伤病潮如何让俄克拉荷马城雷霆队未来的NBA王朝夭折",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 72,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：Oklahoma City looked poised to dominate the NBA for years. Their spectacular run of bad luck is a sobering reminder of the physical cost of today’s game The scariest thing about the play in ...",
+      "summaryZh": "中文翻译：俄克拉荷马城雷霆队似乎有望在NBA称霸多年。他们接连遭遇的厄运令人警醒，提醒人们当今比赛的身体代价。附加赛最可怕的是……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a"
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/oklahoma-city-thunder-injury-crisis-nba-shai-gilgeous-alexander"
         }
       ],
       "accounts": [
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        },
         {
           "name": "@lifeof_scoop",
           "followers": "<10万需复核",
           "why": "本地 newsletter 和 AI 小生意拆解"
         },
         {
-          "name": "@exploraX_",
-          "followers": "<10万需复核",
-          "why": "AI 自动化和增长观点"
+          "name": "@ImKushanK",
+          "followers": "约5万",
+          "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
         }
       ]
     },
@@ -484,10 +518,10 @@
       "title": "社区话题：The Football Daily Christmas Awards 2026",
       "titleZh": "社区话题：2026年《足球日报》圣诞奖",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 86,
+      "heat": 84,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎参加第五届《足球日报》圣诞奖评选。这是在……的部分。",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止馈赠的礼物欢迎参加第五届《足球日报》圣诞奖评选。这就是……的部分。",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -497,28 +531,28 @@
       ],
       "accounts": [
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@TacticsJournal",
+          "name": "@igoeLFC",
           "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
+          "why": "垂直球迷号标题和情绪表达"
         },
         {
-          "name": "@marfawe",
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
           "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "why": "足球短视频和球星热点二创"
         }
       ]
     },
     {
       "platform": "facebook",
       "title": "社区话题：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
-      "titleZh": "社区话题：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊 – 播客",
+      "titleZh": "社区话题：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊——播客",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 71,
+      "heat": 69,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the c...",
       "summaryZh": "中文翻译：Nicky Bandini、Mark Langdon、Paul Watson和Sid Lowe将与Max Rushden一起带来欧洲各地的最新消息，因为冬季休赛期即将开始。请在Apple Podcasts上评分、评论、分享，并加入……",
@@ -536,9 +570,9 @@
           "why": "战术拆解和长图文表达"
         },
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
         },
         {
           "name": "@marfawe",
@@ -549,52 +583,18 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "titleZh": "社区话题：“我们一直很谨慎地保护他的安全，但ChatGPT却突然出现”：为什么我决心谈论我儿子的死",
+      "title": "社区话题：China reportedly considering rare earth export ban after US curbs on AI chips",
+      "titleZh": "社区话题：据报道，在中国对人工智能芯片实施限制后，中国正在考虑禁止稀土出口。",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 77,
+      "heat": 83,
       "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias H...",
-      "summaryZh": "中文翻译：Charbel Habib在15岁的儿子Mathias今年早些时候自杀后，对Sam Altman和OpenAI提起了过失致死诉讼。今年4月，15岁的Mathias H……",
+      "summary": "公开来源显示该议题正在发酵：Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions,...",
+      "summaryZh": "中文翻译：面对华盛顿的技术限制，北京已表明愿意将对关键矿产的支配地位武器化。据报道，中国正在考虑新的稀土出口限制……",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
           "label": "Guardian Technology",
-          "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@Ivy_Dinma",
-          "followers": "约1.2万-5万",
-          "why": "AI 营销和业务运营内容"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
-      "title": "社区话题：Málaga forget their tortoise teachings to be left Europe’s slowest starters",
-      "titleZh": "社区话题：马拉加忘记了“龟兔赛跑”的教诲，成为欧洲开局最慢的球队",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 82,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas Málaga abandoned the learnings of a thousand-year-old cartoon tortois...",
-      "summaryZh": "中文翻译：在五大联赛中，马竞是唯一一支尚未尝到胜利滋味的球队，而比分牌却显示出截然不同的结果。在巴列卡斯，马拉加抛弃了那只千年乌龟的教诲……",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters"
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
         }
       ],
       "accounts": [
@@ -617,7 +617,17 @@
     }
   ],
   "audienceMap": {
+    "实时讨论：How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
     "实时讨论：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "实时讨论：The 100 best male footballers 2026: what we learned from the data": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -632,16 +642,6 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
-    "实时讨论：Napoli embroiled in blame game as De Laurentiis refuses to mince his words": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
     "视觉热点：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
@@ -652,7 +652,7 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
-    "视觉热点：Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’": {
+    "视觉热点：Moving the Goalposts | Ten years of SEASON: ‘Our mission is to counter the male, pale and stale of modern football culture’": {
       "audience": "视觉审美用户、生活方式关注者、体育/娱乐粉丝、喜欢保存清单和轮播的人群。",
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
@@ -662,7 +662,17 @@
       "motivation": "他们需要好看、可保存、可转发的内容，也喜欢把热点变成个人风格表达。",
       "mode": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。"
     },
+    "短视频趋势：How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
     "短视频趋势：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
+    "短视频趋势：The 100 best male footballers 2026: what we learned from the data": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -677,15 +687,10 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
-    "短视频趋势：Napoli embroiled in blame game as De Laurentiis refuses to mince his words": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    "社区话题：How an injury plague laid low the Oklahoma City Thunder’s would-be NBA dynasty": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
     "社区话题：The Football Daily Christmas Awards 2026": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
@@ -697,12 +702,7 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
-    },
-    "社区话题：Málaga forget their tortoise teachings to be left Europe’s slowest starters": {
+    "社区话题：China reportedly considering rare earth export ban after US curbs on AI chips": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
