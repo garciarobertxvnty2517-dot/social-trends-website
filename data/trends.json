@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:21:17.914165+00:00",
-  "generatedAtBeijing": "2027-01-01 16:21",
+  "generatedAt": "2027-01-02T07:45:32.560116+00:00",
+  "generatedAtBeijing": "2027-01-02 15:45",
   "sourceNote": "自动抓取公开 RSS/趋势源生成，适合每日运营快照，关键发布前建议人工复核。",
   "trends": [
     {
@@ -11,7 +11,7 @@
       "heat": 79,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为您的挚爱送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎来到第五届《足球日报》圣诞奖。这就是……",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的馈赠欢迎参加第五届《足球日报》圣诞奖评选。这就是……的部分。",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -39,44 +39,10 @@
     },
     {
       "platform": "x",
-      "title": "实时讨论：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
-      "titleZh": "实时讨论：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊 – 播客",
-      "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 73,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the c...",
-      "summaryZh": "中文翻译：Nicky Bandini、Mark Langdon、Paul Watson和Sid Lowe将与Max Rushden一起带来欧洲各地的最新消息，因为冬季休赛期即将开始。请在Apple Podcasts上评分、评论、分享，并加入……",
-      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        }
-      ]
-    },
-    {
-      "platform": "x",
       "title": "实时讨论：From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "titleZh": "实时讨论：从阿兹特克体育场到人工智能：2026年世界杯再次如期而至，只盼我能记得 | 马克斯·拉什登",
+      "titleZh": "实时讨论：从阿兹特克体育场到人工智能：2026年世界杯再次如期而至，只愿我能记得这一切 | 马克斯·拉什登",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 69,
+      "heat": 71,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more t...",
       "summaryZh": "中文翻译：英格兰队击败了墨西哥队，但输给了阿根廷队；剑桥联队成功升级，但阿森纳队赢得了英超联赛冠军，而我仍然穿着我的球鞋。今天是除夕夜——绝对是一个意义非凡的日子……",
@@ -89,19 +55,19 @@
       ],
       "accounts": [
         {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
           "name": "@elliottvenis",
           "followers": "约5万",
           "why": "足球/体育预测类内容节奏"
         },
         {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@marfawe",
+          "name": "@goalflexo",
           "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
+          "why": "足球短视频和球星热点二创"
         }
       ]
     },
@@ -110,7 +76,7 @@
       "title": "实时讨论：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
       "titleZh": "实时讨论：英超联赛的竞争比以往任何时候都更加激烈，但人们怀念瓜迪奥拉的持续变革 | 乔纳森·威尔逊",
       "topic": "实时讨论、新闻发酵、观点交锋",
-      "heat": 72,
+      "heat": 74,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Pre...",
       "summaryZh": "中文翻译：这个联赛的竞争激烈，胜负往往只在毫厘之间，但我们仍在等待足球的下一个伟大创意。人们越来越强烈地抱怨，英超中没有一支球队……",
@@ -141,13 +107,47 @@
     },
     {
       "platform": "x",
+      "title": "实时讨论：NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+      "titleZh": "实时讨论：NFL季后赛争夺：熊队和狮队将上演胜者全拿的国联北区大战",
+      "topic": "实时讨论、新闻发酵、观点交锋",
+      "heat": 71,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge The best division in football reaches its climax on ...",
+      "summaryZh": "中文翻译：橄榄球最佳赛区将在周日迎来高潮，芝加哥队希望横扫本赛季，而底特律队则希望复仇。橄榄球最佳赛区将在……迎来高潮。",
+      "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@TacticsJournal",
+          "followers": "<10万需复核",
+          "why": "战术拆解和长图文表达"
+        }
+      ]
+    },
+    {
+      "platform": "x",
       "title": "实时讨论：Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
       "titleZh": "实时讨论：法官驳回谷歌、Meta和TikTok要求阻止加州限制的动议",
       "topic": "实时讨论、新闻发酵、观点交锋",
       "heat": 68,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
-      "summaryZh": "中文翻译：联邦法官表示，这些公司的论点“缺乏说服力”，为一项州法律于周五生效铺平了道路。",
+      "summaryZh": "中文翻译：联邦法官表示，这些公司的论点“缺乏说服力”，为周五该州法律的生效铺平了道路。",
       "operation": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。",
       "sources": [
         {
@@ -176,7 +176,7 @@
     {
       "platform": "instagram",
       "title": "视觉热点：Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
-      "titleZh": "视觉热点：徘徊在深渊边缘？这是多米尼克·戴蒙德的2026年游戏评述",
+      "titleZh": "视觉热点：徘徊在深渊边缘？这是多米尼克·戴蒙德（Dominik Diamond）的2026年游戏评述",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 73,
       "sentiment": "mid",
@@ -215,7 +215,7 @@
       "heat": 89,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have un...",
-      "summaryZh": "中文翻译：随着硅谷巨头为资金匮乏的创意产业提供资金支持，他们是否希望通过驾驭时尚来在人工智能的冲击中赢得合法性？硅谷的科技巨头已经……",
+      "summaryZh": "中文翻译：随着硅谷巨头为资金匮乏的创意产业提供资金支持，他们是否希望通过对时尚的掌控，在人工智能颠覆的背景下赢得合法性？硅谷的科技巨头已经……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -244,7 +244,7 @@
     {
       "platform": "instagram",
       "title": "视觉热点：Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "titleZh": "视觉热点：自由与渴望：波切蒂诺为曼联进攻注入新信念 | Will Unwin",
+      "titleZh": "视觉热点：自由与渴望：波切蒂诺为曼联进攻注入新信念 | 威尔·安温",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 76,
       "sentiment": "mid",
@@ -278,12 +278,12 @@
     {
       "platform": "instagram",
       "title": "视觉热点：The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
-      "titleZh": "视觉热点：《今日焦点赛》的诞生：BBC的颠覆性节目如何培养出一批沙发球迷",
+      "titleZh": "视觉热点：《今日焦点赛》的诞生：BBC的颠覆性节目如何培养了一批沙发球迷",
       "topic": "视觉化热点、Reels、轮播、生活方式",
       "heat": 70,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup In 1964, the BBC launched a new channel. BBC2 was created with a re...",
-      "summaryZh": "中文翻译：一本新书探讨了一档电视节目如何单枪匹马地扩大了足球的吸引力，恰逢英格兰队夺得世界杯冠军。1964年，英国广播公司（BBC）开办了一个新频道。BBC2的创立旨在……",
+      "summaryZh": "中文翻译：一本新书探讨了一档电视节目如何单枪匹马地扩大了足球的吸引力，恰逢英格兰队夺得世界杯冠军。1964年，英国广播公司（BBC）开播了一个新频道。BBC2的创立旨在……",
       "operation": "把热点拆成 5 页轮播或 15 秒 Reels：背景、原因、影响、可模仿动作、互动问题。",
       "sources": [
         {
@@ -317,7 +317,7 @@
       "heat": 87,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为您的挚爱送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎来到第五届《足球日报》圣诞奖。这就是……",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的馈赠欢迎参加第五届《足球日报》圣诞奖评选。这就是……的部分。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -345,44 +345,10 @@
     },
     {
       "platform": "tiktok",
-      "title": "短视频趋势：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
-      "titleZh": "短视频趋势：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊 – 播客",
-      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 81,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the c...",
-      "summaryZh": "中文翻译：Nicky Bandini、Mark Langdon、Paul Watson和Sid Lowe将与Max Rushden一起带来欧洲各地的最新消息，因为冬季休赛期即将开始。请在Apple Podcasts上评分、评论、分享，并加入……",
-      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
-          "name": "@goalflexo",
-          "followers": "约2万",
-          "why": "足球短视频和球星热点二创"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        }
-      ]
-    },
-    {
-      "platform": "tiktok",
       "title": "短视频趋势：From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "titleZh": "短视频趋势：从阿兹特克体育场到人工智能：2026年世界杯再次如期而至，只盼我能记得 | 马克斯·拉什登",
+      "titleZh": "短视频趋势：从阿兹特克体育场到人工智能：2026年世界杯再次如期而至，只愿我能记得这一切 | 马克斯·拉什登",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 87,
+      "heat": 89,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more t...",
       "summaryZh": "中文翻译：英格兰队击败了墨西哥队，但输给了阿根廷队；剑桥联队成功升级，但阿森纳队赢得了英超联赛冠军，而我仍然穿着我的球鞋。今天是除夕夜——绝对是一个意义非凡的日子……",
@@ -395,19 +361,19 @@
       ],
       "accounts": [
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
           "name": "@goalflexo",
           "followers": "约2万",
           "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
+        },
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
         }
       ]
     },
@@ -416,7 +382,7 @@
       "title": "短视频趋势：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
       "titleZh": "短视频趋势：英超联赛的竞争比以往任何时候都更加激烈，但人们怀念瓜迪奥拉的持续变革 | 乔纳森·威尔逊",
       "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
-      "heat": 82,
+      "heat": 84,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Pre...",
       "summaryZh": "中文翻译：这个联赛的竞争激烈，胜负往往只在毫厘之间，但我们仍在等待足球的下一个伟大创意。人们越来越强烈地抱怨，英超中没有一支球队……",
@@ -429,11 +395,6 @@
       ],
       "accounts": [
         {
-          "name": "@elliottvenis",
-          "followers": "约5万",
-          "why": "足球/体育预测类内容节奏"
-        },
-        {
           "name": "@Alwys_ChsngFPL",
           "followers": "<10万，FPL 小号",
           "why": "Fantasy football 数据和差异化选题"
@@ -442,6 +403,45 @@
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "title": "短视频趋势：NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+      "titleZh": "短视频趋势：NFL季后赛争夺：熊队和狮队将上演胜者全拿的国联北区大战",
+      "topic": "短视频挑战、趋势音频、反应视频、创作者经济",
+      "heat": 85,
+      "sentiment": "mid",
+      "summary": "公开来源显示该议题正在发酵：The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge The best division in football reaches its climax on ...",
+      "summaryZh": "中文翻译：橄榄球最佳赛区将在周日迎来高潮，芝加哥队希望横扫本赛季，而底特律队则希望复仇。橄榄球最佳赛区将在……迎来高潮。",
+      "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
+      "sources": [
+        {
+          "label": "Guardian Sport",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
         }
       ]
     },
@@ -453,7 +453,7 @@
       "heat": 81,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
-      "summaryZh": "中文翻译：联邦法官表示，这些公司的论点“缺乏说服力”，为一项州法律于周五生效铺平了道路。",
+      "summaryZh": "中文翻译：联邦法官表示，这些公司的论点“缺乏说服力”，为周五该州法律的生效铺平了道路。",
       "operation": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。",
       "sources": [
         {
@@ -487,7 +487,7 @@
       "heat": 86,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in...",
-      "summaryZh": "中文翻译：为您的挚爱送上一份特别的礼物：《足球日报》免费订阅。永不停止的礼物欢迎来到第五届《足球日报》圣诞奖。这就是……",
+      "summaryZh": "中文翻译：为心爱之人送上一份特别的礼物：《足球日报》免费订阅。永不停止的馈赠欢迎参加第五届《足球日报》圣诞奖评选。这就是……的部分。",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -515,44 +515,10 @@
     },
     {
       "platform": "facebook",
-      "title": "社区话题：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
-      "titleZh": "社区话题：巴萨表现出色，拉齐奥领先，拜仁排名第四：足球周刊 – 播客",
-      "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 71,
-      "sentiment": "low",
-      "summary": "公开来源显示该议题正在发酵：Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the c...",
-      "summaryZh": "中文翻译：Nicky Bandini、Mark Langdon、Paul Watson和Sid Lowe将与Max Rushden一起带来欧洲各地的最新消息，因为冬季休赛期即将开始。请在Apple Podcasts上评分、评论、分享，并加入……",
-      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
-      "sources": [
-        {
-          "label": "Guardian Football",
-          "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast"
-        }
-      ],
-      "accounts": [
-        {
-          "name": "@TacticsJournal",
-          "followers": "<10万需复核",
-          "why": "战术拆解和长图文表达"
-        },
-        {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
-          "name": "@marfawe",
-          "followers": "约2万",
-          "why": "世界杯图文梗和球迷口吻"
-        }
-      ]
-    },
-    {
-      "platform": "facebook",
       "title": "社区话题：From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "titleZh": "社区话题：从阿兹特克体育场到人工智能：2026年世界杯再次如期而至，只盼我能记得 | 马克斯·拉什登",
+      "titleZh": "社区话题：从阿兹特克体育场到人工智能：2026年世界杯再次如期而至，只愿我能记得这一切 | 马克斯·拉什登",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 87,
+      "heat": 89,
       "sentiment": "low",
       "summary": "公开来源显示该议题正在发酵：England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more t...",
       "summaryZh": "中文翻译：英格兰队击败了墨西哥队，但输给了阿根廷队；剑桥联队成功升级，但阿森纳队赢得了英超联赛冠军，而我仍然穿着我的球鞋。今天是除夕夜——绝对是一个意义非凡的日子……",
@@ -565,19 +531,19 @@
       ],
       "accounts": [
         {
-          "name": "@igoeLFC",
-          "followers": "<10万需复核",
-          "why": "垂直球迷号标题和情绪表达"
-        },
-        {
           "name": "@TacticsJournal",
           "followers": "<10万需复核",
           "why": "战术拆解和长图文表达"
         },
         {
-          "name": "@Alwys_ChsngFPL",
-          "followers": "<10万，FPL 小号",
-          "why": "Fantasy football 数据和差异化选题"
+          "name": "@marfawe",
+          "followers": "约2万",
+          "why": "世界杯图文梗和球迷口吻"
+        },
+        {
+          "name": "@elliottvenis",
+          "followers": "约5万",
+          "why": "足球/体育预测类内容节奏"
         }
       ]
     },
@@ -586,10 +552,10 @@
       "title": "社区话题：Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
       "titleZh": "社区话题：法官驳回谷歌、Meta和TikTok要求阻止加州限制的动议",
       "topic": "社区讨论、家庭消费、本地化、长帖解释",
-      "heat": 68,
+      "heat": 70,
       "sentiment": "mid",
       "summary": "公开来源显示该议题正在发酵：The companies’ arguments were “unpersuasive,” the federal judge said, clearing the way for a state law to take effect on Friday.",
-      "summaryZh": "中文翻译：联邦法官表示，这些公司的论点“缺乏说服力”，为一项州法律于周五生效铺平了道路。",
+      "summaryZh": "中文翻译：联邦法官表示，这些公司的论点“缺乏说服力”，为周五该州法律的生效铺平了道路。",
       "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
       "sources": [
         {
@@ -599,19 +565,53 @@
       ],
       "accounts": [
         {
-          "name": "@marcinteodoru",
-          "followers": "约4.1万",
-          "why": "AI 视觉内容和教程表达"
-        },
-        {
-          "name": "@Bennettxai",
-          "followers": "<10万需复核",
-          "why": "AI 自动化实操内容"
-        },
-        {
           "name": "@ImKushanK",
           "followers": "约5万",
           "why": "AI 自动化教学和工具演示"
+        },
+        {
+          "name": "@lifeof_scoop",
+          "followers": "<10万需复核",
+          "why": "本地 newsletter 和 AI 小生意拆解"
+        },
+        {
+          "name": "@marcinteodoru",
+          "followers": "约4.1万",
+          "why": "AI 视觉内容和教程表达"
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "title": "社区话题：Premier League: 10 things to look out for this weekend",
+      "titleZh": "社区话题：英超联赛：本周末值得关注的10件事",
+      "topic": "社区讨论、家庭消费、本地化、长帖解释",
+      "heat": 86,
+      "sentiment": "low",
+      "summary": "公开来源显示该议题正在发酵：Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland ...",
+      "summaryZh": "中文翻译：格罗斯仍然是布莱顿的关键人物，阿森纳有望取得罕见的零封，而阿尔贝洛亚可能离出局更近一步。最新积分榜 | 最佳射手 | 也请在TikTok上关注我们。在埃兰……",
+      "operation": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。",
+      "sources": [
+        {
+          "label": "Guardian Football",
+          "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend"
+        }
+      ],
+      "accounts": [
+        {
+          "name": "@Alwys_ChsngFPL",
+          "followers": "<10万，FPL 小号",
+          "why": "Fantasy football 数据和差异化选题"
+        },
+        {
+          "name": "@igoeLFC",
+          "followers": "<10万需复核",
+          "why": "垂直球迷号标题和情绪表达"
+        },
+        {
+          "name": "@goalflexo",
+          "followers": "约2万",
+          "why": "足球短视频和球星热点二创"
         }
       ]
     }
@@ -622,17 +622,17 @@
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
-    "实时讨论：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast": {
-      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
-      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
-      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
-    },
     "实时讨论：From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
     },
     "实时讨论：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson": {
+      "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
+      "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
+      "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
+    },
+    "实时讨论：NFL playoff race: Bears and Lions set for winner-take-all NFC North clash": {
       "audience": "新闻敏感用户、行业从业者、体育/科技评论者、喜欢参与即时讨论的人群。",
       "motivation": "他们想第一时间知道发生了什么，并通过转发、评论、站队表达自己的判断。",
       "mode": "用事实来源 + 一句话判断 + 开放式问题发布。适合 thread、快评、数据截图和创始人视角。"
@@ -667,17 +667,17 @@
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
-    "短视频趋势：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast": {
-      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
-      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
-      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
-    },
     "短视频趋势：From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
     },
     "短视频趋势：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson": {
+      "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
+      "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
+      "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
+    },
+    "短视频趋势：NFL playoff race: Bears and Lions set for winner-take-all NFC North clash": {
       "audience": "年轻用户、短视频创作者、meme 参与者、喜欢快速模仿和二创的人群。",
       "motivation": "他们追求参与感、反差、情绪释放和容易复制的模板。",
       "mode": "用 3 秒 hook + 可复制模板 + 评论区任务。优先测试多个开头，再保留完播率最高版本。"
@@ -692,17 +692,17 @@
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
-    "社区话题：Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast": {
-      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
-      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
-      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
-    },
     "社区话题：From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
     },
     "社区话题：Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions": {
+      "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
+      "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
+      "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
+    },
+    "社区话题：Premier League: 10 things to look out for this weekend": {
       "audience": "家长、本地社区用户、中小企业主、社群管理员和实用信息消费者。",
       "motivation": "他们更关心热点对家庭、社区、工作和日常消费有什么实际影响。",
       "mode": "把热点改写成社区问题、经验征集或实用清单。适合长帖、群组讨论和 Reels 二次分发。"
